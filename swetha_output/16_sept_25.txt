@@ -1,0 +1,16 @@
+# USR-NLG Paragraph Generation Results
+# Source: data/test/input.txt
+# Language: english
+# Mode: zero_shot
+# Total items: 1
+# Successful batches: 1/1
+# Generated on: 2025-09-16 15:57:46
+# Segment Order: Geo_ncert_7stnd_8ch_0024a|Geo_ncert_7stnd_8ch_0024b|Geo_ncert_7stnd_8ch_0024c|Geo_ncert_7stnd_8ch_0025a|Geo_ncert_7stnd_8ch_0025b|Geo_ncert_7stnd_8ch_0026a|Geo_ncert_7stnd_8ch_0026b|Geo_ncert_7stnd_8ch_0027a|Geo_ncert_7stnd_8ch_0027b|Geo_ncert_7stnd_8ch_0028a|Geo_ncert_7stnd_8ch_0028b
+
+sentence_ids: Geo_ncert_7stnd_8ch_0024a|Geo_ncert_7stnd_8ch_0024b|Geo_ncert_7stnd_8ch_0024c|Geo_ncert_7stnd_8ch_0025a|Geo_ncert_7stnd_8ch_0025b|Geo_ncert_7stnd_8ch_0026a|Geo_ncert_7stnd_8ch_0026b|Geo_ncert_7stnd_8ch_0027a|Geo_ncert_7stnd_8ch_0027b|Geo_ncert_7stnd_8ch_0028a|Geo_ncert_7stnd_8ch_0028b
+type: paragraph
+segments: 11
+original: अब आप यह जानते हैं। | कि अमेजन बेसिन भूमध्य रेखा के आस पास फैला है । | और पूरे वर्ष यहाँ गर्म एवं नम जलवायु रहती है। | यहाँ का मौसम दिन एवं रात दोनों ही समय लगभग समान रूप से गर्म एवं आर्द्र होता है । | तथा शरीर में चिपचिपाहट महसूस होती है। | इस प्रदेश में लगभग प्रतिदिन वर्षा होती है । | और वह भी बिना किसी पूर्व चेतावनी के होती है। | दिन का तापमान उच्च होती है। | एवं आर्द्रता अति उच्च होती है। | रात के समय तापमान कम हो जाता है । | लेकिन आर्द्रता वैसी ही बनी रहती है।
+generated: Now you know that the Amazon basin is spread near the Equator; the area near the Equator has a hot and humid climate throughout the year, and its weather has both day and night temperatures almost the same, and the body feels sticky. This region almost always has rain, and it rains without any prior warning. The day temperature is high, and the humidity is also very high, but the night temperature becomes low, whereas that remains the same.
+==================================================
+

@@ -1,0 +1,281 @@
+<segment_id=Geo_ncert_7stnd_8ch_0001>
+#रेणुका बहुत उत्साहित थी।
+reNukA	1	female	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	5:k1	-	-	-	-
+bahuwa_7	3	-	-	4:intf	-	-	-	-
+uwsAhiwa_3	4	-	-	5:k1s	-	-	-	-
+hE_1-past	5	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0002>
+#उसके चाचा श्रीकांत लगभग चार महीने के बाद आज घर में थे।
+$wyax	1	-	-	2:rhh	Geo_ncert_7stnd_8ch_0001.2:coref	distal	-	-
+cAcA_2	2	anim/male	-	11:k1	-	-	-	-
+SrIkAMwa	3	male	-	-	-	-	-	4:begin
+[ne_1]	4	per	-	2:rs	-	-	-	-
+4	5	numex	-	-	-	-	-	7:count
+mahInA_1	6	-	pl	-	-	-	-	7:unit
+[time_meas_1]	7	-	-	8:rkl	-	lagaBaga_1	-	-
+bAxa_1	8	-	-	-	-	-	-	12:whole
+Aja_1	9	-	-	-	-	-	-	12:part
+[temporal_1]	12	-	-	11:k7t	-	-	-	-
+Gara_1	10	-	-	11:k7p	-	-	-	-
+hE_1-past	11	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0003a>
+#वह एक वन्यजीव फोटोग्राफर थे ।
+$wyax	1	-	-	6:k1	Geo_ncert_7stnd_8ch_0002.2:coref	distal	-	-
+eka_2	2	-	-	5:quant	-	-	-	-
+vanyajIva_1	3	-	-	-	-	-	-	5:mod
+^PotogrAPara_1	4	anim	-	-	-	-	-	5:head
+[nc_1]	5	-	-	6:k1s	-	-	-	-
+hE_1-past	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0003b>
+#तथा वह बहुत यात्रा करते थे।
+$wyax	1	-	-	5:k1	Geo_ncert_7stnd_8ch_0002.2:coref	distal	-	-
+bahuwa_1	2	-	-	5:krvn	-	-	-	-
+yAwrA_2	3	-	-	-	-	-	-	5:kriyAmUla
+kara_1-wA_WA_1	4	-	-	-	-	-	-	5:verbalizer
+[cp_1]	5	-	-	0:main	Geo_ncert_7stnd_8ch_0003a.6:samuccaya	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0004>
+#बहुत छोटी उम्र से ही रेणुका की रुचि वन्यजीव एवं वनों में थी जब उसके चाचा ने प्रकृति संबंधी पुस्तकों से उसका परिचय कराया।
+bahuwa_1	1	-	-	2:intf	-	-	-	-
+CotA_1	2	-	-	3:mod	-	-	-	-
+umra_1	3	-	-	-	-	-	-	4:start
+[span_1]	4	-	-	11:k7t	-	hI_2	-	-
+reNukA	5	female	-	-	-	-	-	6:begin
+[ne_1]	6	per	-	7:r6	-	-	-	-
+ruci_1	7	-	-	11:k1	-	-	-	-
+vanyajIva_1	8	anim	-	-	-	-	-	10:op1
+vana_1	9	-	pl	-	-	-	-	10:op2
+[conj_1]	10	-	-	11:k7	-	-	-	-
+hE_1-past	11	-	-	0:main	-	-	-	-
+$yax	12	-	-	22:k7t	4:coref	-	-	-
+$wyax	13	-	-	14:r6	6:coref	distal	-	-
+cAcA_2	14	anim/male	-	22:pk1	-	-	-	-
+prakqwi_1	15	-	-	-	-	-	-	17:mod
+saMbaMXI_1	16	-	-	-	-	-	-	17:head
+[compound_1]	17	-	-	18:mod	-	-	-	-
+puswaka_1	18	-	pl	22:k2	-	-	-	-
+$wyax	19	-	-	22:jk1	6:coref	distal	-	-
+paricaya_1	20	-	-	-	-	-	-	22:kriyAmUla
+kara_1-yA_WA_1	21	-	causative	-	-	-	-	22:verbalizer
+[cp_1]	22	-	-	4:rcsamAnakAla	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0005>
+#दूरस्थ भूस्थल एवं वहाँ रहने वाले लोगोंकी तसवीरें उसे हमेशा आकर्षित करती थी।
+xUrasWa_2	1	-	-	2:mod	-	-	-	-
+BUsWala_1	2	-	-	-	-	-	-	6:op1
+$wyax	3	-	-	4:k7p	2:coref	distal	-	-
+raha_1	4	-	-	5:mod	-	-	-	-
+loga_2	5	-	pl	-	-	-	-	6:op2
+[conj_1]	6	-	-	7:r6	-	-	-	-
+wasavIra_1	7	-	pl	12:k1	-	-	-	-
+$wyax	8	-	-	12:k2	Geo_ncert_7stnd_8ch_0004.6:coref	distal	-	-
+hameSA_1	9	-	-	12:freq	-	-	-	-
+AkarRiwa_4	10	-	-	-	-	-	-	12:kriyAmUla
+kara_1-wA_WA_1	11	-	-	-	-	-	-	12:verbalizer
+[cp_1]	12	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0006>
+#रेणुका, इन तसवीरों में तुम विश्व के विभिन्न भागों के लोगों को देख सकती हो।
+reNukA	1	female	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	10:rad	-	-	-	-
+$wyax	3	-	-	4:dem	-	proximal	-	-
+wasavIra_1	4	-	pl	10:k7	-	-	-	-
+$addressee	5	anim	-	10:k1	-	-	-	-
+viSva_6	6	-	-	8:r6	-	def	-	-
+viBinna_1	7	-	-	8:mod	-	-	-	-
+BAga_2	8	-	pl	9:r6	-	-	-	-
+loga_2	9	-	pl	10:k2	-	-	-	-
+xeKa_1-0_sakawA_hE_1	10	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+<segment_id=Geo_ncert_7stnd_8ch_0007a>
+#इनमें कुछ शुष्क रेगिस्तान से हैं।
+$wyax	1	-	-	3:rn	Geo_ncert_7stnd_8ch_0006.9:coref	proximal	-	-
+kuCa_1	2	-	-	7:k1	-	-	-	-
+SuRka_2	4	-	-	5:mod	-	-	-	-
+regiswAna_1	5	-	-	7:k5	-	-	-	-
+hE_1-pres	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0007b>
+#एवं कुछ बर्फीले प्रदेशों से हैं।
+kuCa_1	1	-	-	6:k1	-	-	-	-
+barPIlA_1	3	-	-	4:mod	-	-	-	-
+praxeSa_1	4	-	pl	6:k5	-	-	-	-
+hE_1-pres	6	-	-	0:main	Geo_ncert_7stnd_8ch_0007a.7:samuccaya	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0007c>
+#एवं कुछ गर्म-नम वर्षा वनों से हैं।
+kuCa_1	1	-	-	8:k1	-	-	-	-
+garma+nama_1	3	-	-	6:mod	-	-	-	-
+varRA_1	4	-	-	-	-	-	-	6:mod
+vana_2	5	-	-	-	-	-	-	6:head
+[nc_1]	6	-	-	8:k5	-	-	-	-
+hE_1-pres	8	-	-	0:main	Geo_ncert_7stnd_8ch_0007b.6:samuccaya	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0008a>
+#रेणुका ने यह कहा।
+reNukA	1	female	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	4:k1	-	-	-	-
+$wyax	3	-	-	4:k2	Geo_ncert_7stnd_8ch_0008b.5:coref	proximal	-	-
+kaha_1-yA_hE_1	4	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0008b>
+#वे मुझसे कितना अलग दिखते हे।
+$wyax	1	-	-	5:k1	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+$speaker	2	anim	-	1:rv	-	-	-	-
+kiwanA_1	3	-	-	4:intf	-	-	-	-
+alaga_1	4	-	-	5:k1s	-	-	-	-
+xiKa_1-wA_hE_1	5	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_00010a>
+#श्रीकांत चाचा ने यह कहा।
+SrIkAMwa	1	male	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	3:rs	-	-	-	-
+cAcA_1	3	anim/male	-	5:k1	-	-	-	-
+$wyax	4	-	-	5:k2	Geo_ncert_7stnd_8ch_00010c.11:coref	proximal	-	-
+kaha_1-yA_hE_1	5	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_00010b>
+#कि वे देखने में भले ही अलग हो ।
+$wyax	1	-	-	4:k1	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+xeKa_1	2	-	-	4:k7	-	-	-	-
+alaga_7	3	-	-	4:k1s	-	-	-	-
+hE_1-pres	4	-	-	0:main	Geo_ncert_7stnd_8ch_00010c.11:vyABicAra	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_00010c>
+#लेकिन उनके भोजन, कपडा एवं मकान जैसी जीवन की मूल आवश्यकताएँ हमारे समान ही है।
+$wyax	1	-	-	5:r6	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+Bojana_1	2	-	-	-	-	-	-	5:op1
+kapadZA_2	3	-	-	-	-	-	-	5:op2
+makAna_2	4	-	-	-	-	-	-	5:op3
+[conj_1]	5	-	-	8:re	-	-	-	-
+jIvana_1	6	-	-	8:r6	-	-	-	-
+mUla_11	7	-	-	8:mod	-	-	-	-
+AvaSyakawA_2	8	-	pl	11:k1	-	-	-	-
+$speaker	9	anim	pl	10:r6	-	-	-	-
+samAna_2	10	-	-	11:k1s	-	hI_1	-	-
+hE_1-pres	11	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0012a>
+#उनके बच्चे भी शायद तुम्हारी ही तरह खेलते हैं ।
+$wyax	1	-	-	2:rhh	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+baccA_1	2	-	pl	5:k1	-	BI_1	-	-
+SAyaxa_2	3	-	-	5:vkvn	-	-	-	-
+$addressee	4	anim	-	5:krvn	-	hI_2	-	-
+Kela_1-wA_hE_1	5	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0012b>
+#कभी वे झगडते है।
+kaBI_1	1	-	-	3:freq	-	-	-	-
+$wyax	2	-	-	3:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+JagadZa_1-wA_hE_1	3	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0012c>
+#फिर वे समझोता कर लेते हैं।
+$wyax	1	-	-	4:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+samaJOwA_6	2	-	-	-	-	-	-	4:kriyAmUla
+kara_1-wA_hE_1	3	-	-	-	-	[shade:le_1]	-	4:verbalizer
+[cp_1]	4	-	-	0:main	Geo_ncert_7stnd_8ch_0012b.3:uwwarkAla	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0012d>
+#वे गाते है।
+$wyax	1	-	-	2:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+gA_1-wA_hE_1	2	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0012e>
+#वे नाचते हैं।
+$wyax	1	-	-	2:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+nAca_1-wA_hE_1	2	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0012f>
+#एवं वे घरेलू कार्यों में अपने परिवार के मदद करते है ।
+$wyax	1	-	-	8:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+GarelU_1	2	-	-	3:mod	-	-	-	-
+kArya_3	3	-	pl	8:rt	-	-	-	-
+apnA	4	-	-	5:r6	1:coref	-	-	-
+parivAra_1	5	-	-	8:k2	-	-	-	-
+maxaxa_1	6	-	-	-	-	-	-	8:kriyAmula
+kara_1-wA_hE_1	7	-	-	-	-	-	-	8:verbalizer
+[cp_1]	8	-	-	0:main	Geo_ncert_7stnd_8ch_0012e.2:samuccaya	-	-	-
+%affirmative 
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0013a>
+#वे प्रकृति के करीब रहते हैं ।
+$wyax	1	-	-	4:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+prakqwi_4	2	-	-	4:k7p	-	-	-	-
+raha_1-wA_hE_1	4	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0013b>
+#एवं वे जीवन की शुरुआत में ही प्रकृति की देखभाल करना सीख जाते हैं।
+$wyax	1	-	-	8:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+jIvana_1	2	-	-	3:r6	-	-	-	-
+SuruAwa_1	3	-	-	8:k7t	-	hI_2	-	-
+prakqwi_4	4	-	-	7:k2	-	-	-	-
+xeKaBAla_1	5	-	-	-	-	-	-	7:kriyAmUla
+kara_17	6	-	-	-	-	-	-	7:verbalizer
+[cp_1]	7	-	-	8:k2	-	-	-	-
+sIKa_1-wA_hE_1	8	-	-	0:main	Geo_ncert_7stnd_8ch_0013a.4:samuccaya	[shade:jA_1]	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0014>
+#वे मछली पकडना एवं वनों से सामग्री एकत्र करना सीख जाते हैं।
+$wyax	1	-	-	10:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+maCalI_1	2	-	-	3:k2	-	-	-	-
+pakadZa_5	3	-	-	-	-	-	-	9:op1
+vana_2	4	-	pl	8:k5	-	-	-	-
+sAmagrI_2	5	-	-	8:k2	-	-	-	-
+ekawra_2	6	-	-	-	-	-	-	8:kriyAmUla
+kara_17	7	-	-	-	-	-	-	8:verbalizer
+[cp_1]	8	-	-	-	-	-	-	9:op2
+[conj_1]	9	-	-	10:k2	-	-	-	-
+sIKa_1-wA_hE_1	10	-	-	0:main	-	[shade:jA_1]	-	-
+%affirmative
+</segment_id>

@@ -1,0 +1,471 @@
+<sent_id=Geo_ncert_7stnd_8ch_0001>
+#रेणुका बहुत उत्साहित थी।
+reNukA	1	female	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	5:k1	-	-	-	-
+bahuwa_7	3	-	-	4:intf	-	-	-	-
+uwsAhiwa_3	4	-	-	5:k1s	-	-	-	-
+hE_1-past	5	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+
+<sent_id=Geo_ncert_7stnd_8ch_0002>
+#उसके चाचा श्रीकांत लगभग चार महीने के बाद आज घर में थे।
+$wyax	1	-	-	2:rhh	Geo_ncert_7stnd_8ch_0001.2:coref	distal	-	-
+cAcA_2	2	anim/male	-	11:k1	-	-	-	-
+SrIkAMwa	3	male	-	-	-	-	-	4:begin
+[ne_1]	4	per	-	2:rs	-	-	-	-
+4	5	numex	-	-	-	-	-	7:count
+mahInA_1	6	-	pl	-	-	-	-	7:unit
+[time_meas_1]	7	-	-	8:rkl	-	lagaBaga_1	-	-
+bAxa_1	8	-	-	-	-	-	-	12:whole
+Aja_1	9	-	-	-	-	-	-	12:part
+[temporal_1]	12	-	-	11:k7t	-	-	-	-
+Gara_1	10	-	-	11:k7p	-	-	-	-
+hE_1-past	11	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0003a>
+#वह एक वन्यजीव फोटोग्राफर थे ।
+$wyax	1	-	-	6:k1	Geo_ncert_7stnd_8ch_0002.2:coref	distal	-	-
+eka_2	2	-	-	5:quant	-	-	-	-
+vanyajIva_1	3	-	-	-	-	-	-	5:mod
+^PotogrAPara_1	4	anim	-	-	-	-	-	5:head
+[nc_1]	5	-	-	6:k1s	-	-	-	-
+hE_1-past	6	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0003b>
+#तथा वह बहुत यात्रा करते थे।
+$wyax	1	-	-	5:k1	Geo_ncert_7stnd_8ch_0002.2:coref	distal	-	-
+bahuwa_1	2	-	-	5:krvn	-	-	-	-
+yAwrA_2	3	-	-	-	-	-	-	5:kriyAmUla
+kara_1-wA_WA_1	4	-	-	-	-	-	-	5:verbalizer
+[cp_1]	5	-	-	0:main	Geo_ncert_7stnd_8ch_0003a.6:samuccaya	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0004>
+#बहुत छोटी उम्र से ही रेणुका की रुचि वन्यजीव एवं वनों में थी जब उसके चाचा ने प्रकृति संबंधी पुस्तकों से उसका परिचय कराया।
+bahuwa_1	1	-	-	2:intf	-	-	-	-
+CotA_1	2	-	-	3:mod	-	-	-	-
+umra_1	3	-	-	-	-	-	-	4:start
+[span_1]	4	-	-	11:k7t	-	hI_2	-	-
+reNukA	5	female	-	-	-	-	-	6:begin
+[ne_1]	6	per	-	7:r6	-	-	-	-
+ruci_1	7	-	-	11:k1	-	-	-	-
+vanyajIva_1	8	anim	-	-	-	-	-	10:op1
+vana_1	9	-	pl	-	-	-	-	10:op2
+[conj_1]	10	-	-	11:k7	-	-	-	-
+hE_1-past	11	-	-	0:main	-	-	-	-
+$yax	12	-	-	22:k7t	4:coref	-	-	-
+$wyax	13	-	-	14:r6	6:coref	distal	-	-
+cAcA_2	14	anim/male	-	22:pk1	-	-	-	-
+prakqwi_1	15	-	-	-	-	-	-	17:mod
+saMbaMXI_1	16	-	-	-	-	-	-	17:head
+[compound_1]	17	-	-	18:mod	-	-	-	-
+puswaka_1	18	-	pl	22:k2	-	-	-	-
+$wyax	19	-	-	22:jk1	6:coref	distal	-	-
+paricaya_1	20	-	-	-	-	-	-	22:kriyAmUla
+kara_1-yA_WA_1	21	-	causative	-	-	-	-	22:verbalizer
+[cp_1]	22	-	-	4:rcsamAnakAla	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0005>
+#दूरस्थ भूस्थल एवं वहाँ रहने वाले लोगोंकी तसवीरें उसे हमेशा आकर्षित करती थी।
+xUrasWa_2	1	-	-	2:mod	-	-	-	-
+BUsWala_1	2	-	-	-	-	-	-	6:op1
+$wyax	3	-	-	4:k7p	2:coref	distal	-	-
+raha_1	4	-	-	5:mod	-	-	-	-
+loga_2	5	-	pl	-	-	-	-	6:op2
+[conj_1]	6	-	-	7:r6	-	-	-	-
+wasavIra_1	7	-	pl	12:k1	-	-	-	-
+$wyax	8	-	-	12:k2	Geo_ncert_7stnd_8ch_0004.6:coref	distal	-	-
+hameSA_1	9	-	-	12:freq	-	-	-	-
+AkarRiwa_4	10	-	-	-	-	-	-	12:kriyAmUla
+kara_1-wA_WA_1	11	-	-	-	-	-	-	12:verbalizer
+[cp_1]	12	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0006>
+#रेणुका, इन तसवीरों में तुम विश्व के विभिन्न भागों के लोगों को देख सकती हो।
+reNukA	1	female	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	10:rad	-	-	-	-
+$wyax	3	-	-	4:dem	-	proximal	-	-
+wasavIra_1	4	-	pl	10:k7	-	-	-	-
+$addressee	5	anim	-	10:k1	-	-	-	-
+viSva_6	6	-	-	8:r6	-	def	-	-
+viBinna_1	7	-	-	8:mod	-	-	-	-
+BAga_2	8	-	pl	9:r6	-	-	-	-
+loga_2	9	-	pl	10:k2	-	-	-	-
+xeKa_1-0_sakawA_hE_1	10	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+<sent_id=Geo_ncert_7stnd_8ch_0007a>
+#इनमें कुछ शुष्क रेगिस्तान से हैं।
+$wyax	1	-	-	3:rn	Geo_ncert_7stnd_8ch_0006.9:coref	proximal	-	-
+kuCa_1	2	-	-	7:k1	-	-	-	-
+SuRka_2	4	-	-	5:mod	-	-	-	-
+regiswAna_1	5	-	-	7:k5	-	-	-	-
+hE_1-pres	7	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0007b>
+#एवं कुछ बर्फीले प्रदेशों से हैं।
+kuCa_1	1	-	-	6:k1	-	-	-	-
+barPIlA_1	3	-	-	4:mod	-	-	-	-
+praxeSa_1	4	-	pl	6:k5	-	-	-	-
+hE_1-pres	6	-	-	0:main	Geo_ncert_7stnd_8ch_0007a.7:samuccaya	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0007c>
+#एवं कुछ गर्म-नम वर्षा वनों से हैं।
+kuCa_1	1	-	-	8:k1	-	-	-	-
+garma+nama_1	3	-	-	6:mod	-	-	-	-
+varRA_1	4	-	-	-	-	-	-	6:mod
+vana_2	5	-	-	-	-	-	-	6:head
+[nc_1]	6	-	-	8:k5	-	-	-	-
+hE_1-pres	8	-	-	0:main	Geo_ncert_7stnd_8ch_0007b.6:samuccaya	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0008a>
+#रेणुका ने यह कहा।
+reNukA	1	female	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	4:k1	-	-	-	-
+$wyax	3	-	-	4:k2	Geo_ncert_7stnd_8ch_0008b.5:coref	proximal	-	-
+kaha_1-yA_hE_1	4	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+
+<sent_id=Geo_ncert_7stnd_8ch_0008b>
+#वे मुझसे कितना अलग दिखते हे।
+$wyax	1	-	-	5:k1	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+$speaker	2	anim	-	1:rv	-	-	-	-
+kiwanA_1	3	-	-	4:intf	-	-	-	-
+alaga_1	4	-	-	5:k1s	-	-	-	-
+xiKa_1-wA_hE_1	5	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_00010a>
+#श्रीकांत चाचा ने यह कहा।
+SrIkAMwa	1	male	-	-	-	-	-	2:begin
+[ne_1]	2	per	-	3:rs	-	-	-	-
+cAcA_1	3	anim/male	-	5:k1	-	-	-	-
+$wyax	4	-	-	5:k2	Geo_ncert_7stnd_8ch_00010c.11:coref	proximal	-	-
+kaha_1-yA_hE_1	5	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_00010b>
+#कि वे देखने में भले ही अलग हो ।
+$wyax	1	-	-	4:k1	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+xeKa_1	2	-	-	4:k7	-	-	-	-
+alaga_7	3	-	-	4:k1s	-	-	-	-
+hE_1-pres	4	-	-	0:main	Geo_ncert_7stnd_8ch_00010c.11:vyABicAra	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_00010c>
+#लेकिन उनके भोजन, कपडा एवं मकान जैसी जीवन की मूल आवश्यकताएँ हमारे समान ही है।
+$wyax	1	-	-	5:r6	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+Bojana_1	2	-	-	-	-	-	-	5:op1
+kapadZA_2	3	-	-	-	-	-	-	5:op2
+makAna_2	4	-	-	-	-	-	-	5:op3
+[conj_1]	5	-	-	8:re	-	-	-	-
+jIvana_1	6	-	-	8:r6	-	-	-	-
+mUla_11	7	-	-	8:mod	-	-	-	-
+AvaSyakawA_2	8	-	pl	11:k1	-	-	-	-
+$speaker	9	anim	pl	10:r6	-	-	-	-
+samAna_2	10	-	-	11:k1s	-	hI_1	-	-
+hE_1-pres	11	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0012a>
+#उनके बच्चे भी शायद तुम्हारी ही तरह खेलते हैं ।
+$wyax	1	-	-	2:rhh	Geo_ncert_7stnd_8ch_0006.9:coref	distal	-	-
+baccA_1	2	-	pl	5:k1	-	BI_1	-	-
+SAyaxa_2	3	-	-	5:vkvn	-	-	-	-
+$addressee	4	anim	-	5:krvn	-	hI_2	-	-
+Kela_1-wA_hE_1	5	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0012b>
+#कभी वे झगडते है।
+kaBI_1	1	-	-	3:freq	-	-	-	-
+$wyax	2	-	-	3:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+JagadZa_1-wA_hE_1	3	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0012c>
+#फिर वे समझोता कर लेते हैं।
+$wyax	1	-	-	4:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+samaJOwA_6	2	-	-	-	-	-	-	4:kriyAmUla
+kara_1-wA_hE_1	3	-	-	-	-	[shade:le_1]	-	4:verbalizer
+[cp_1]	4	-	-	0:main	Geo_ncert_7stnd_8ch_0012b.3:uwwarkAla	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0012d>
+#वे गाते है।
+$wyax	1	-	-	2:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+gA_1-wA_hE_1	2	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0012e>
+#वे नाचते हैं।
+$wyax	1	-	-	2:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+nAca_1-wA_hE_1	2	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0012f>
+#एवं वे घरेलू कार्यों में अपने परिवार के मदद करते है ।
+$wyax	1	-	-	8:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+GarelU_1	2	-	-	3:mod	-	-	-	-
+kArya_3	3	-	pl	8:rt	-	-	-	-
+apnA	4	-	-	5:r6	1:coref	-	-	-
+parivAra_1	5	-	-	8:k2	-	-	-	-
+maxaxa_1	6	-	-	-	-	-	-	8:kriyAmula
+kara_1-wA_hE_1	7	-	-	-	-	-	-	8:verbalizer
+[cp_1]	8	-	-	0:main	Geo_ncert_7stnd_8ch_0012e.2:samuccaya	-	-	-
+%affirmative 
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0013a>
+#वे प्रकृति के करीब रहते हैं ।
+$wyax	1	-	-	4:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+prakqwi_4	2	-	-	4:k7p	-	-	-	-
+raha_1-wA_hE_1	4	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0013b>
+#एवं वे जीवन की शुरुआत में ही प्रकृति की देखभाल करना सीख जाते हैं।
+$wyax	1	-	-	8:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+jIvana_1	2	-	-	3:r6	-	-	-	-
+SuruAwa_1	3	-	-	8:k7t	-	hI_2	-	-
+prakqwi_4	4	-	-	7:k2	-	-	-	-
+xeKaBAla_1	5	-	-	-	-	-	-	7:kriyAmUla
+kara_17	6	-	-	-	-	-	-	7:verbalizer
+[cp_1]	7	-	-	8:k2	-	-	-	-
+sIKa_1-wA_hE_1	8	-	-	0:main	Geo_ncert_7stnd_8ch_0013a.4:samuccaya	[shade:jA_1]	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0014>
+#वे मछली पकडना एवं वनों से सामग्री एकत्र करना सीख जाते हैं।
+$wyax	1	-	-	10:k1	Geo_ncert_7stnd_8ch_0012a.2:coref	distal	-	-
+maCalI_1	2	-	-	3:k2	-	-	-	-
+pakadZa_5	3	-	-	-	-	-	-	9:op1
+vana_2	4	-	pl	8:k5	-	-	-	-
+sAmagrI_2	5	-	-	8:k2	-	-	-	-
+ekawra_2	6	-	-	-	-	-	-	8:kriyAmUla
+kara_17	7	-	-	-	-	-	-	8:verbalizer
+[cp_1]	8	-	-	-	-	-	-	9:op2
+[conj_1]	9	-	-	10:k2	-	-	-	-
+sIKa_1-wA_hE_1	10	-	-	0:main	-	[shade:jA_1]	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0015H>
+#अमेजन बेसिन में जीवन।
+amejana	1	-	-	-	-	-	-	3:begin
+besina	2	-	-	-	-	-	-	3:inside
+[ne_1]	3	place	-	4:k7p	-	def	-	-
+jIvana_1	4	-	-	0:main	-	-	-	-
+%heading
+</sent_id>
+
+
+<sent_id=Geo_ncert_7stnd_8ch_0015>
+#अमेजन बेसिन के विषय में जानने से पहले हम मानचित्र देखे।
+amejana	1	-	-	-	-	-	-	3:begin
+besina	2	-	-	-	-	-	-	3:inside
+[ne_1]	3	place	-	4:k7	-	def	-	-
+jAna_10	4	-	-	7:rblpk	-	-	-	-
+$speaker	5	anim	pl	7:k1	-	-	-	-
+mAnaciwra_1	6	-	-	7:k2	-	-	-	-
+xeKa_1-e_1	7	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0016a>
+#आप ध्यान यह दें।
+$addressee	1	anim	pl	5:k1	-	respect	-	-
+XyAna_1	2	-	-	-	-	-	-	5:kriyAmUla
+$wyax	3	-	-	5:k2	Geo_ncert_7stnd_8ch_0016b.12:coref	proximal	-	-
+xe_1-o_1	4	-	-	-	-	-	-	5:verbalizer
+[cp_1]	5	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0016b>
+#कि उष्णकटिबंधीय प्रदेश कर्क रेखा और मकर रेखा के मध्य स्थित हैं।
+uRNakatibaMXIya_1	1	-	-	2:mod	-	-	-	-
+praxeSa_1	2	-	-	12:k1	-	def	-	-
+karka	3	-	-	-	-	-	-	5:begin
+reKA	4	-	-	-	-	-	-	5:inside
+[ne_1]	5	ne	-	-	-	def	-	9:op1
+makara	6	-	-	-	-	-	-	8:begin
+reKA_1	7	-	-	-	-	-	-	8:inside
+[ne_2]	8	ne	-	-	-	def	-	9:op2
+[conj_1]	9	-	-	10:rdl	-	-	-	-
+maXya_1	10	-	-	11:k7p	-	-	-	-
+sWiwa_2	11	-	-	12:k1s	-	-	-	-
+hE_1-pres	12	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0017>
+#भूमध्य रेखा के 10° उत्तर से 10° दक्षिण के मध्य के भाग को भूमध्यरेखीय प्रदेश कहते है।
+BUmaXya	1	-	-	-	-	-	-	3:begin
+reKA	2	-	-	-	-	-	-	3:inside
+[ne_1]	3	ne	-	10:r6	-	def	-	-
+10	4	numex	-	-	-	-	-	6:count
+digrI+uwwara_1	5	-	-	-	-	-	-	6:unit
+[dist_meas_1]	6	-	-	-	-	-	-	10:start
+10	7	numex	-	-	-	-	-	9:count
+digrI+xakRiNa_1	8	-	-	-	-	-	-	9:unit
+[dist_meas_2]	9	-	-	-	-	-	-	10:end
+[span_1]	10	-	-	11:r6	-	-	-	-
+maXya_1	11	-	-	12:r6	-	-	-	-
+BAga_20	12	-	-	15:k2	-	-	-	-
+BUmaXyareKIya_1	13	-	-	14:mod	-	-	-	-
+praxeSa_1	14	-	-	15:k2s	-	def	-	-
+kaha_1-wA_hE_1	15	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+<sent_id=Geo_ncert_7stnd_8ch_0018>
+#अमेजन नदी इसी प्रदेश से होकर बहती है।
+amejana	1	-	-	-	-	-	-	3:begin
+naxI	2	-	-	-	-	-	-	3:inside
+[ne_1]	3	ne	-	6:k1	-	def	-	-
+$wyax	4	-	-	5:dem	-	proximal	-	-
+praxeSa_1	5	-	-	6:rp	-	-	-	-
+baha_1-wA_hE_1	6	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0019a>
+#आप ध्यान यह दें।
+$addressee	1	anim	pl	5:k1	-	respect	-	-
+XyAna_1	2	-	-	-	-	-	-	5:kriyAmUla
+$wyax	3	-	-	5:k2	Geo_ncert_7stnd_8ch_0019b.11:coref	proximal	-	-
+xe_1-o_1	4	-	-	-	-	-	-	5:verbalizer
+[cp_1]	5	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+<sent_id=Geo_ncert_7stnd_8ch_0019b>
+#कि यह पशिचम में पर्वतों से निकल कर पूर्व में अंधमहासागर में कैसे पहुँचती है?
+$wyax	1	-	-	11:k1	Geo_ncert_7stnd_8ch_0018.3:coref	proximal	-	-
+paScima_1	2	-	-	-	-	-	-	4:whole
+parvawa_1	3	-	pl	-	-	-	-	4:part
+[spatial_1]	4	-	-	5:k5	-	-	-	-
+nikala_3	5	-	-	11:rpk	-	-	-	-
+pUrva_1	6	-	-	-	-	-	-	9:whole
+aMXamahAsAgara	7	-	-	-	-	-	-	8:begin
+[ne_1]	8	ne	-	-	-	def	-	9:part
+[spatial_2]	9	-	-	11:k2p	-	-	-	-
+$kim	10	-	-	11:krvn	-	-	-	-
+pahuzca_1-wA_hE_1	11	-	-	0:main	-	-	-	-
+%interrogative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0020>
+#जिस स्थान पर कोई नदी किसी अन्य जल राशि में मिलती है उसे नदी का मुहाना कहते हैं।
+$yax	1	-	-	2:dem	-	-	-	-
+sWAna_1	2	-	-	10:k7p	-	-	-	-
+koI_4	3	-	-	4:quant	-	-	-	-
+naxI_1	4	-	-	10:k1	-	-	-	-
+koI_4	5	-	-	9:quant	-	-	-	-
+anya_1	6	-	-	9:quant	-	-	-	-
+jala_1	7	-	-	-	-	-	-	9:mod
+rASi_10	8	-	-	-	-	-	-	9:head
+[nc_1]	9	-	-	10:k7p	-	-	-	-
+mila_1-wA_hE_1	10	-	-	11:rcloc	-	-	-	-
+$wyax	11	-	-	14:k2	2:coref	distal	-	-
+naxI_1	12	-	-	13:r6	-	-	-	-
+muhAnA_2	13	-	-	14:k2s	-	-	-	-
+kaha_1-wA_hE_1	14	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0021>
+#अमेजन नदी में बहुत सारी सहायक नदियाँ मिलकर अमेजन बेसिन का निर्माण करती हैं।
+amejana	1	-	-	-	-	-	-	3:begin
+naxI	2	-	-	-	-	-	-	3:inside
+[ne_1]	3	ne	-	7:k7p	-	def	-	-
+bahuwa_2	4	-	-	6:quant	-	sArA_1	-	-
+sahAyaka_13	5	-	-	6:mod	-	-	-	-
+naxI_1	6	-	pl	13:k1	-	-	-	-
+mila_24	7	-	-	13:krvn	-	-	-	-
+amejana	8	-	-	-	-	-	-	10:begin
+besina	9	-	-	-	-	-	-	10:inside
+[ne_2]	10	ne	-	13:k2	-	def	-	-
+nirmANa_16	11	-	-	-	-	-	-	13:kriyAmUla
+kara_1-wA_hE_1	12	-	-	-	-	-	-	13:verbalizer
+[cp_1]	13	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0022>
+#यह नदी बेसिन ब्राजील के भागों, पेरू के कुछ भागों, बोलीविया, इक्वाडोर, कोलंबिया के भागों तथा वेनेजुएला के छोटे भाग से अपवाहित होती है।
+$wyax	1	-	-	4:dem	-	proximal	-	-
+naxI_1	2	-	-	-	-	-	-	4:mod
+besina_1	3	-	-	-	-	-	-	4:head
+[nc_1]	4	-	-	26:k1	-	-	-	-
+brAjIla	5	-	-	-	-	-	-	6:begin
+[ne_1]	6	place	-	7:r6	-	-	-	-
+BAga_1	7	-	pl	-	-	-	-	24:op1
+perU	8	-	-	-	-	-	-	9:begin
+[ne_2]	9	place	-	11:r6	-	-	-	-
+kuCa_1	10	-	-	11:quant	-	-	-	-
+BAga_2	11	-	pl	-	-	-	-	24:op2
+bolIviyA	12	-	-	-	-	-	-	13:begin
+[ne_3]	13	place	-	-	-	-	-	18:op1
+ikvAdora	14	-	-	-	-	-	-	15:begin
+[ne_4]	15	place	-	-	-	-	-	18:op2
+kolaMbiyA	16	-	-	-	-	-	-	17:begin
+[ne_5]	17	-	-	-	-	-	-	18:op3
+[conj_1]	18	-	-	19:r6	-	-	-	-
+BAga_2	19	-	pl	-	-	-	-	24:op3
+venejuelA	20	-	-	-	-	-	-	21:begin
+[ne_6]	21	place	-	23:r6	-	-	-	-
+CotA_1	22	-	-	23:mod	-	-	-	-
+BAga_2	23	-	-	-	-	-	-	24:op4
+[conj_2]	24	-	-	25:rp	-	-	-	-
+apavAhiwa_1	25	-	-	26:k1s	-	-	-	-
+ho_1-wA_hE_1	26	-	-	0:main	-	-	-	-
+%affirmative
+</sent_id>
+
+<sent_id=Geo_ncert_7stnd_8ch_0023>
+#क्या आप इस बेसिन में स्थित उन देशों के नाम बता सकते हैं जिनसे भूमध्य रेखा गुजरती है?
+$addressee	1	anim	pl	8:k1	-	respect	-	-
+$wyax	2	-	-	3:dem	-	proximal	-	-
+besina_1	3	-	-	4:k7p	-	-	-	-
+sWiwa_1	4	-	-	6:mod	-	-	-	-
+$wyax	5	-	-	6:dem	-	distal	-	-
+xeSa_1	6	-	pl	7:r6	13:coref	-	-	-
+nAma_1	7	-	-	8:k2	-	-	-	-
+bawA_1-0_sakawA_hE_1	8	-	-	0:main	-	-	-	-
+$yax	9	-	-	13:rp	-	-	-	-
+BUmaXya	10	-	-	-	-	-	-	12:begin
+reKA	11	-	-	-	-	-	-	12:inside
+[ne_1]	12	ne	-	13:k1	-	def	-	-
+gujara_1-wA_hE_1	13	-	-	6:rcdelim	-	-	-	-
+%yn_interrogative
+</sent_id>
