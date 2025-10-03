@@ -1,0 +1,169 @@
+<segment_id=Geo_ncert_7stnd_8ch_0100>
+#विनोद एक मछुआरा है जो बिहार के मतवाली मौन गाँव में रहता है।
+vinoxa	1	male	-	-	-	-	-	13:begin
+eka_2	2	-	-	3:quant	-	-	-	-
+maCuArA_2	3	anim	-	4:k1s	-	-	-	-
+hE_1-pres	4	-	-	0:main	-	-	-	-
+$yax	5	-	-	12:k1	13:coref	-	-	-
+bihAra	6	-	-	-	-	-	-	14:begin
+mawavAlI	8	-	-	-	-	-	-	15:begin
+mOna	9	-	-	-	-	-	-	15:inside
+gAzva_1	10	-	-	12:k7p	-	-	-	-
+raha_1-wA_hE_1	12	-	-	13:rcelab	-	-	-	-
+[ne_1]	13	per	-	4:k1	-	-	-	-
+[ne_2]	14	place	-	10:r6	-	-	-	-
+[ne_3]	15	-	-	10:rs	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0101>
+#आज वह एक प्रसन्न व्यक्ति है।
+Aja_1	1	-	-	6:k7t	-	-	-	-
+$wyax	2	-	-	6:k1	Ge0_ncert_7stnd_8ch_0100.13:coref	distal	-	-
+eka_2	3	-	-	5:quant	-	-	-	-
+prasanna_2	4	-	-	5:mod	-	-	-	-
+vyakwi_1	5	-	-	6:k1s	-	-	-	-
+hE_1-pres	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0102>
+#मछलियों की विभिन्न प्रजातियों को पालने के लिए उसने अपने साथी मछुआरों- रविन्द्रए किशोर, राजीव तथा अन्य के साथ मौन या चापझील को साफ किया।
+maCalI_1	1	anim	pl	4:r6	-	-	-	-
+viBinna_1	3	-	-	4:mod	-	-	-	-
+prajAwi_2	4	-	pl	6:k2	-	-	-	-
+pAla_18	6	-	-	30:rt	-	-	-	-
+$wyax	9	-	-	30:k1	Geo_ncert_7stnd_8ch_0100.13:coref	distal	-	-
+apanA	10	-	-	11:r6	9:coref	-	-	-
+sAWI_5	11	-	-	12:mod	-	-	-	-
+maCuArA_2	12	-	pl	30:rask1	-	-	-	-
+ravinxrae	14	-	-	-	-	-	-	29:begin
+kiSora	15	male	-	-	-	-	-	29:inside
+rAjIva	17	male	-	-	-	-	-	33:begin
+anya_1	19	-	-	-	-	-	-	31:op3
+mOna_11	22	-	-	-	-	-	-	32:op1
+cApaJIla_1	24	-	-	-	-	-	-	32:op2
+sAPa_5	26	-	-	-	-	-	-	30:kriyAmUla
+kara_1-yA_1	27	-	-	-	-	-	-	30:verbalizer
+[ne_1]	29	per	-	-	-	-	-	31:op1
+[cp_1]	30	-	-	0:main	-	-	-	-
+[conj_1]	31	-	-	30:rask1	-	-	-	-
+[disjunct_1]	32	-	-	30:k2	-	-	-	-
+[ne_2]	33	per	-	-	-	-	-	31:op2
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0103>
+#झील में उगने वाले स्थानीय खरपतवार (वैलीनेरिया, हाइड्रिला) मछलियों का भोजन बनते हैं।
+JIla_1	1	-	-	3:k7p	-	-	-	-
+uga_1	3	-	-	6:mod	-	-	-	-
+sWAnIya_1	5	-	-	6:mod	-	-	-	-
+KarapawavAra_1	6	-	-	15:k1	-	-	-	-
+^vElIneriyA_1	8	-	-	-	-	-	-	16:op1
+^hAidrilA_1	10	-	-	-	-	-	-	16:op2
+maCalI_1	12	anim	pl	14:r6	-	-	-	-
+Bojana_1	14	-	-	15:k2	-	-	-	-
+bana_1-wA_hE_1	15	-	-	0:main	-	-	-	-
+[conj_1]	16	-	-	6:rs	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0104>
+#झील के आस-पास की भूमि उपजाऊ है।
+JIla_1	1	-	-	3:rdl	-	-	-	-
+Asa+pAsa_1	3	-	-	5:r6	-	-	-	-
+BUmi_1	5	-	-	7:k1	-	-	-	-
+upajAU_1	6	-	-	7:k1s	-	-	-	-
+hE_1-pres	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0105>
+#वह इस जमीन पर धान, मक्का एवं दलहन, जैसी फसलें बोता है।
+$wyax	1	-	-	13:k1	Geo_ncert_7stnd_8ch_0100.13:coref	distal	-	-
+$wyax	2	-	-	3:dem	-	proximal	-	-
+jamIna_3	3	-	-	13:k7p	-	-	-	-
+XAna_1	5	-	-	-	-	-	-	16:op1
+makkA_1	7	-	-	-	-	-	-	16:op2
+xalahana_1	9	-	-	-	-	-	-	16:op3
+Pasala_2	12	-	pl	13:k2	-	-	-	-
+bo_1-wA_hE_1	13	-	-	0:main	-	-	-	-
+[conj_1]	16	-	-	12:re	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0106>
+#खेत की जुताई के लिए भैंसे का उपयोग किया जाता है।
+Kewa_3	1	-	-	3:r6	-	-	-	-
+juwAI_2	3	-	-	13:rt	-	-	-	-
+BEMsa_1	6	anim	pl	13:k2	-	-	-	-
+upayoga_1	8	-	-	-	-	-	-	13:kriyAmUla
+kara_1-yA_jA_wA_hE_1	9	-	-	-	-	-	-	13:verbalizer
+[cp_1]	13	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0107>
+#वहाँ के लोग बहुत संतुष्ट हैं।
+$wyax	1	-	-	3:r6	Geo_ncert_7stnd_8ch_0100.10:coref	-	-	-
+loga_1	3	anim	-	6:k1	-	-	-	-
+bahuwa_7	4	-	-	5:quant	-	-	-	-
+saMwuRta_1	5	-	-	6:k1s	-	-	-	-
+hE_1-pres	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0108>
+#नदी में पकडने, खाने व बेचने के लिए काफी मछलियाँ हैं जिन्हें पकडकर वो पास के शहरों में भी बेचते हैं।
+naxI_1	1	-	-	12:k7p	-	-	-	-
+pakada_1	3	-	-	-	-	-	-	14:op1
+KA_1	5	-	-	-	-	-	-	14:op2
+beca_1	7	-	-	-	-	-	-	14:op3
+kAPI_5	10	-	-	11:quant	-	-	-	-
+maCalI_1	11	anim	pl	12:k1	-	-	-	-
+hE_1-pres	12	-	-	0:main	-	-	-	-
+[conj_1]	14	-	-	12:rt	-	-	-	-
+$yax	15	-	-	16:k2	11:coref	-	-	-
+pakada_1	16	-	-	20:rpk	-	-	-	-
+$wyax	17	-	-	20:k1	Geo_ncert_7stnd_8ch_0100.13:coref	distal	-	-
+pAsa_5	18	-	-	19:rdl	-	-	-	-
+Sahara_2	19	-	pl	20:k7p	-	BI_1	-	-
+beca_1-wA_hE_1	20	-	-	11:rcdelim	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0110>
+#यह समुदाय प्रकृति के साथ समरसता बनाकर रहता है।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+samuxAya_1	2	-	-	8:k1	-	-	-	-
+prakqwi_4	3	-	-	8:k1as	-	-	-	-
+samarasawA_2	6	-	-	7:k2	-	-	-	-
+banA	7	-	-	8:krvn	-	-	-	-
+raha_1-wA_hE_1	8	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0111>
+#जब तक पास के शहरों का प्रदूषण इस झील तक नहीं पहुँचता तब तक मत्स्य पालन को कोई खतरा नहीं है।
+pAsa_5	2	-	-	4:r6	-	-	-	-
+Sahara_2	4	-	pl	6:r6	-	-	-	-
+praxURaNa_1	6	-	-	11:k1	-	-	-	-
+$wyax	7	-	-	8:dem	-	proximal	-	-
+JIla_1	8	-	-	11:k2p	-	waka_1	-	-
+nahIM_1	10	-	-	11:neg	-	-	-	-
+pahuzca_1	11	-	-	12:rcsamAnakAla	-	-	-	-
+$wyax	12	-	-	20:k7t	Geo_ncert_7stnd_8ch_0111.11:coref	waka_1	-	-
+mawsya_1	14	-	-	-	-	-	-	21:mod
+pAlana_26	15	-	-	-	-	-	-	21:head
+koI_1	17	-	-	18:mod	-	-	-	-
+KawarA_3	18	-	-	20:k1	-	-	-	-
+nahIM_1	19	-	-	20:neg	-	-	-	-
+hE_5-pres	20	-	-	0:main	-	-	-	-
+[nc_1]	21	-	-	20:k4a	-	-	-	-
+$yax	22	-	-	11:k7t	-	waka_1	-	-
+%negative
+</segment_id>
+
+
+
+

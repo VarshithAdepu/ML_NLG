@@ -1,0 +1,352 @@
+<segment_id=Geo_ncert_7stnd_9ch_0001TITLE>
+#रेगिस्तान में जीवन ।
+regiswAna_1	1	-	-	3:k7p	-	-	-	-
+jIvana_1	3	-	-	0:main	-	-	-	-
+%title
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0002a>
+#अध्याय 5 में आप यह पढ चुके हैं।
+aXyAya_1	1	-	-	2:rs	-	-	-	-
+5	2	numex	-	6:k7p	-	-	-	-
+$addressee	4	anim	pl	6:k1	-	respect	-	-
+$wyax	5	-	-	6:k2	Geo_ncert_7stnd_8ch_0002b.11:coref	proximal	-	-
+paDa_1-0_cukA_hE_1	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0002b>
+#कि पेड-पौधे, पशुओं एवं मनुष्यों के लिए जल ही जीवन है।
+peda_1	1	-	-	-	-	-	-	15:op1
+paSu_1	3	anim	pl	-	-	-	-	13:op2
+manuRya_1	5	anim	pl	-	-	-	-	13:op3
+jala_1	8	-	-	11:k1	-	hI_1	-	-
+jIvana_1	10	-	-	11:k1s	-	-	-	-
+hE_1-pres	11	-	-	0:main	-	-	-	-
+[conj_1]	13	-	-	11:rt	-	-	-	-
+pOXA_1	14	-	pl	-	-	-	-	15:op2
+[xvanxva_1]	15	-	-	-	-	-	-	13:op1
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0003a>
+#जहाँ पीने के लिए जल न हो।
+$yax	1	-	-	7:k7p	-	-	-	-
+pI_1	2	-	-	7:rt	-	-	-	-
+jala_1	5	-	-	7:k1	-	-	-	-
+na_1	6	-	-	7:neg	-	-	-	-
+ho_1	7	-	-	Geo_ncert_7stnd_9ch_0003d.28:rcloc	-	-	-	-
+%negative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0003b>
+#जहाँ मवेशियों को चरने के लिए घास न हो।
+$yax	1	-	-	16:k7p	-	-	-	-
+maveSI_1	9	anim	pl	11:k2	-	-	-	-
+cara_1	11	-	-	16:rt	-	-	-	-
+GAsa_1	14	-	-	16:k1	-	-	-	-
+na_1	15	-	-	16:neg	-	-	-	-
+hE_1-e_2	16	-	-	Geo_ncert_7stnd_9ch_0003d.28:rcloc	-	-	-	-
+%negative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0003c>
+#एवं जहाँ फसलों के उगने के लिए जल न हो।
+$yax	1	-	-	25:k7p	-	-	-	-
+Pasala_1	18	-	pl	20:k1	-	-	-	-
+uga_1	20	-	-	25:rt	-	-	-	-
+jala_1	23	-	-	25:k1	-	-	-	-
+na_1	24	-	-	25:neg	-	-	-	-
+hE_1-e_2	25	-	-	Geo_ncert_7stnd_9ch_0003d.28:rcloc	Geo_ncert_7stnd_9ch_0003b.16:samuccaya	-	-	-	
+%negative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0003d>
+#ऐसे स्थान पर किसी भी जीव के लिए जीवन कठिन ही होगा।
+$wyax	27	-	-	44:dem	-	proximal	-	-
+sWAna_1	28	-	-	38:k7p	-	-	-	-
+koI_1	30	-	-	32:quant	-	BI_1	-	-
+jIva_1	32	anim	-	38:rt	-	-	-	-
+jIvana_1	35	-	-	38:k1	-	-	-	-
+kaTina_1	36	-	-	38:k1s	-	hI_1	-	-
+ho_1-gA_1	38	-	-	0:main	-	-	-	-
+prakAra_1	44	-	-	28:r6	Geo_ncert_7stnd_9ch_0003c.25:coref	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0004>
+#अब हम विश्व के उन स्थानों के बारे में पढेंगे जहाँ लोग अत्यधिक कष्टकारी तापमान में भी जीना सीख चुके हैं।
+aba_1	1	-	-	10:k7t	-	-	-	-
+$speaker	2	anim	pl	10:k1	-	-	-	-
+viSva_1	3	-	-	6:r6	-	-	-	-
+$wyax	5	-	-	6:dem	-	distal	-	-
+sWAna_1	6	-	-	10:k7	-	-	-	-
+paDa_1-gA_1	10	-	-	0:main	-	-	-	-
+$yax	11	-	-	19:k7p	6:coref	-	-	-
+loga_1	12	-	-	19:k1	-	-	-	-
+awyaXika_1	13	-	-	14:intf	-	-	-	-
+kaRtakAra_1	14	-	-	15:mod	-	-	-	-
+wApamAna_1	15	-	-	18:k7	-	BI_1	-	-
+jI_1	18	-	-	19:k2	-	-	-	-
+sIKa_1-0_cUkA_hE_1	19	-	-	6:rcloc	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0005a>
+#इनमें से कुछ स्थान आग की तरह गर्म हैं ।
+$wyax	1	-	-	4:rn	Geo_ncert_7stnd_9ch_0004.6:coref	proximal	-	-
+kuCa_1	3	-	-	4:quant	-	-	-	-
+sWAna_1	4	-	-	9:k1	-	-	-	-
+Aga_1	5	-	-	8:ru	-	-	-	-
+garma_1	8	-	-	9:k1s	-	-	-	-
+hE_1-pres	9	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0005b>
+#तो कुछ बर्फ़ की तरह ठंडे हैं।
+kuCa_1	1	-	-	2:quant	-	wo_1	-	-
+barPZa_1	2	-	-	5:ru	-	-	-	-
+TaMdA_1	5	-	-	6:k1s	-	-	-	-
+hE_1-pres	6	-	-	0:main	Geo_ncert_7stnd_9ch_0005a.9:sammucaya	-	-	-
+sWAna_1	7	-	-	6:k1	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0006>
+#ये विश्व के रेगिस्तानी क्षेत्र हैं।
+$wyax	1	-	pl	6:k1	Geo_ncert_7stnd_9ch_0001H.1:coref	proximal	-	-
+viSva_1	2	-	-	5:r6	-	-	-	-
+regiswAnI_1	4	-	-	5:mod	-	-	-	-
+kRewra_1	5	-	-	6:k1s	-	-	-	-
+hE_1-pres	6	-	-	0:main	-	-	-	-
+-
+</segment_id>
+<segment_id=Geo_ncert_7stnd_9ch_0007>
+#इन क्षेत्रों में कम वर्षा, विरल वनस्पति एवं चरम तापमान होते हैं।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+kRewra_1	2	-	pl	12:k7p	-	-	-	-
+varRA_1	5	-	-	-	-	-	-	15:op1
+virala_1	7	-	-	8:mod	-	-	-	-
+vanaspawi_1	8	-	-	-	-	-	-	15:op2
+carama_1	10	-	-	11:mod	-	-	-	-
+wApamAna_1	11	-	-	-	-	-	-	15:op3
+ho_1-wA_hE_1	12	-	-	0:main	-	-	-	-
+[conj_1]	15	-	-	12:k1	-	-	-	-
+kama_1	16	-	-	5:mod	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0008>
+#तापमान के आधार पर रेगिस्तान गर्म या ठंडे हो सकते हैं।
+wApamAna_1	1	-	-	9:k7	-	def	-	-
+regiswAna_1	5	-	-	9:k1	-	-	-	-
+garma_1	6	-	-	-	-	-	-	13:op1
+TaMdA_1	8	-	pl	-	-	-	-	13:op2
+ho_1-0_sakawA_hE_1	9	-	-	0:main	-	-	-	-
+[disjunct_1]	13	-	-	9:k1s	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0009>
+#इन स्थानों में जहाँ कहीं भी थोडा-बहुत जल उपलब्ध होता है, लोग वहाँ कृषि करने के लिए बस जाते हैं।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+sWAna_1	2	-	pl	20:k7p	-	-	-	-
+$yax	4	-	-	10:k7p	2:coref	BI_1	-	-
+WodA+bahuwa_1	7	-	-	8:quant	-	-	-	-
+jala_1	8	-	-	10:k1	-	-	-	-
+upalabXa_1	9	-	-	10:k1s	-	-	-	-
+ho_1-wA_hE_1	10	-	-	2:rcloc	-	-	-	-
+loga_1	13	-	-	20:k1	-	-	-	-
+kqRi_1	15	-	-	-	-	-	-	24:kriyAmUla
+kara_1	16	-	pl	-	-	-	-	24:verbalizer
+basa_1-wA_hE_1	20	-	-	0:main	-	[shade:jA_1]	-	-
+[cp_1]	24	-	-	20:rt	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0010H>
+#गर्म रेगिस्तान-सहारा ।
+garma_1	1	-	-	2:mod	-	-	-	-
+regisawAna	2	-	-	5:rs	-	-	-	-
+sahArA	4	-	-	-	-	-	-	5:begin
+[ne_1]	5	place	-	-	0:main	-	-	-	-
+%heading
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0011>
+#विश्व एवं अफ़्रीका महाद्वीप के मानचित्र को देखिए।
+viSva_1	1	-	-	-	-	-	-	10:op1
+aPZrIkA	3	-	-	-	-	-	-	12:begin
+mahAxvIpa	4	-	-	-	-	-	-	12:inside
+mAnaciwra_1	6	-	-	8:k2	-	def	-	-
+xeKa_1-o_1	8	-	-	0:main	-	-	-	-
+[conj_1]	10	-	-	6:r6	-	-	-	-
+$addressee	11	anim	pl	8:k1	-	respect	-	-
+[ne_1]	12	place	-	-	-	-	-	10:op2
+%imperative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0012>
+#उत्तरी अफ़्रीका के बडे भू-भाग पर फैले सहारा के रेगिस्तान का पता लगाएँ।
+uwwarI_1	1	-	-	2:mod	-	-	-	-
+aPZrIkA	2	-	-	-	-	-	-	17:begin
+badA_1	4	-	-	5:mod	-	-	-	-
+BU+BAga_1	5	-	-	7:k7p	-	-	-	-
+PEla_1	7	-	kqw	10:rvks	-	-	-	-
+sahArA	8	-	-	-	-	-	-	18:begin
+regiswAna_1	10	-	-	15:k2	-	-	-	-
+pawA_1	12	-	-	-	-	-	-	15:kriyAmUla
+lagA_1-o_1	13	-	-	-	-	-	-	15:verbalizer
+[cp_1]	15	-	-	0:main	-	-	-	-
+$addressee	16	anim	pl	15:k1	-	respect	-	-
+[ne_1]	17	place	-	5:r6	-	-	-	-
+[ne_2]	18	place	-	10:r6	-	-	-	-
+%imperative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0013>
+#यह विश्व का सबसे बडा रेगिस्तान है।
+$wyax	1	-	-	7:k1	Geo_ncert_7stnd_9ch_0012.10:coref	proximal	-	-
+viSva_1	2	-	-	6:r6	-	def	-	-
+badA_1	5	-	superl	6:mod	-	-	-	-
+regiswAna_1	6	-	-	7:k1s	-	-	-	-
+hE_1-pres	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0014>
+#यह लगभग 8.54 लाख वर्ग किलोमीटर के क्षेत्र में फैला हुआ है।
+$wyax	1	-	-	15:k1	Geo_ncert_7stnd_9ch_0012.10:coref	proximal	-	-
+854000	4	numex	-	-	-	-	-	14:count
+varga+kilomItara_1	5	-	-	-	-	-	-	14:unit
+kRewra_1	8	-	-	10:k7p	-	-	-	-
+PEla_1	10	-	kqw	15:k1s	-	-	-	-
+[dist_meas_1]	14	-	-	8:r6	-	lagaBaga_1	-	-
+hE_1-pres	15	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0015a>
+#क्या आपको याद यह है।
+$addressee	2	anim	pl	5:k4a	-	respect	-	-
+yAxa_1	3	-	-	5:k1	-	-	-	-
+$wyax	4	-	-	5:k1s	Geo_ncert_7stnd_9ch_0015b.8:coref	proximal	-	-
+hE_1-pres	5	-	-	0:main	-	-	-	-
+%yn_interrogative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0015b>
+#कि भारत का क्षेत्रफल 32.8 लाख वर्ग किलोमीटर है?
+BArawa	1	-	-	-	-	-	-	11:begin
+kRewraPala_1	3	-	-	8:k1	-	-	-	-
+3280000	5	numex	-	-	-	-	-	10:count
+varga+kilomItara_1	6	-	-	-	-	-	-	10:unit
+hE_1-pres	8	-	-	0:main	-	-	-	-
+[dist_meas_1]	10	-	-	8:k1s	-	-	-	-
+[ne_1]	11	place	-	3:r6	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0016>
+#सहारा रेगिस्तान ग्यारह देशों से घिरा हुआ है।
+sahArA	1	-	-	-	-	-	-	7:begin
+regiswAna_1	2	-	-	7:rs	-	-	-	-
+11	3	numex	-	4:card	-	-	-	-
+xeSa_1	4	-	pl	6:k1	-	-	-	-
+Gira_1	6	-	kqw	8:k1s	-	-	-	-
+[ne_1]	7	place	-	8:k1	-	-	-	-
+hE_1-pres	8	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0017>
+#ये देश हैं-अल्जीरिया, चाड, मिस्त्र, लीबिया, माली, मौरितानिया, मोरक्को, नाइजर, सूडान, ट्यूनिशिया एवं पश्चिमी सहारा।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+xeSa_1	2	place	-	27:k1	-	-	-	-
+aljIriyA	3	-	-	-	-	-	-	29:begin
+cAda	5	-	-	-	-	-	-	28:begin
+miswra	7	-	-	-	-	-	-	30:begin
+lIbiyA	9	-	-	-	-	-	-	31:begin
+mAlI	11	-	-	-	-	-	-	32:begin
+mOriwAniyA	13	-	-	-	-	-	-	33:begin
+morakko	15	-	-	-	-	-	-	34:begin
+nAijara	17	-	-	-	-	-	-	35:begin
+sUdAna	19	-	-	-	-	-	-	36:begin
+tyUniSiyA	21	-	-	-	-	-	-	37:begin
+paScimI	23	-	-	-	-	-	-	38:begin
+sahArA_1	24	-	-	-	-	-	-	38:inside
+[conj_1]	26	-	-	27:k1s	-	-	-	-
+hE_1-pres	27	-	-	0:main	-	-	-	-
+[ne_2]	28	place	-	-	-	-	-	26:op2
+[ne_1]	29	place	-	-	-	-	-	26:op1
+[ne_3]	30	place	-	-	-	-	-	26:op3
+[ne_4]	31	place	-	-	-	-	-	26:op4
+[ne_5]	32	place	-	-	-	-	-	26:op5
+[ne_6]	33	place	-	-	-	-	-	26:op6
+[ne_7]	34	place	-	-	-	-	-	26:op7
+[ne_8]	35	place	-	-	-	-	-	26:op8
+[ne_9]	36	place	-	-	-	-	-	26:op9
+[ne_10]	37	place	-	-	-	-	-	26:op10
+[ne_11]	38	place	-	-	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0018>
+#रेगिस्तान के बारे में सोचते समय आपके मस्तिष्क में तुरंत ही रेत का दृश्य उभरता है।
+regiswAna_1	1	-	-	5:k7	-	-	-	-
+soca_1	5	-	-	8:rsk	-	-	-	-
+$addressee	7	anim	pl	8:r6	-	respect	-	-
+maswiRka_1	8	-	-	15:k7p	-	-	-	-
+wuraMwa_1	10	-	-	15:krvn	-	hI_1	-	-
+rewa_1	12	-	-	14:r6	-	-	-	-
+xqSya_1	14	-	-	15:k1	-	def	-	-
+uBara_1-wA_hE_1	15	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0019a>
+#परंतु सहारा मरुस्थल बालू की विशाल परतों से ढँका हुआ ही नहीं हैं।
+sahArA	1	-	-	-	-	-	-	30:begin
+marusWala	2	-	-	-	-	-	-	30:inside
+bAlU	3	-	-	6:r6	-	-	-	-
+viSAla_1	5	-	-	6:mod	-	-	-	-
+parawa_1	6	-	pl	8:k3	-	-	-	-
+Dazka_1	8	-	kqw	31:k1s	-	hI_1	-	-
+nahIM_1	11	-	-	31:neg	-	-	-	-
+[ne_1]	30	place	-	31:k1	-	-	-	-
+hE_1-pres	31	-	-	0:main	Geo_ncert_7stnd_9ch_0018.15:viroXI	-	-	-
+%negative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_9ch_0019b>
+#वरन् वहाँ बजरी के मैदान और नग्न चट्टानी सतह वाले उत्थित पठार भी पाए जाते हैं।
+$wyax	1	-	-	9:k7p	-	-	-	-
+bajarI_1	2	-	-	3:r6	-	-	-	-
+mExAna_1	3	-	-	-	-	-	-	10:op1
+nagna_1	4	-	-	8:mod	-	-	-	-
+cattAnI_1	5	-	-	8:mod	-	-	-	-
+sawaha_1	6	-	mawup	8:mod	-	-	-	-
+uwWiwa_1	7	-	-	8:mod	-	-	-	-
+paTAra_1	8	-	-	-	-	-	-	10:op2
+pA_1-yA_jA_wA_hE_1	9	-	-	0:main	Geo_ncert_7stnd_9ch_0019a.31:samuccaya	-	BI_1	-
+[conj_1]	10	-	-	9:k2	-	BI_2	-	-	-
+%pass_affirmative
+</segment_id>
+
+
+
+<segment_id=Geo_ncert_7stnd_9ch_0020>
+#ये चट्टानी सतहें कुछ स्थानों पर 2500 मीटर से भी अधिक ऊँची हैं।
+$wyax	1	-	-	3:dem	-	proximal	-	-
+cattAnI_1	2	-	-	3:mod	-	-	-	-
+sawaha_1	3	-	pl	13:k1	-	-	-	-
+kuCa_1	4	-	-	5:quant	-	-	-	-
+sWAna_1	5	-	pl	13:k7p	-	-	-	-
+2500	7	numex	-	-	-	-	-	15:count
+mItara_1	8	-	-	-	-	BI_1	-	15:unit
+UzcA_1	12	-	-	13:k1s	-	-	-	-
+hE_1-pres	13	-	-	0:main	-	-	-	-
+[height_meas_1]	15	-	-	12:quantmore	-	-	-	-
+%affirmative
+</segment_id>

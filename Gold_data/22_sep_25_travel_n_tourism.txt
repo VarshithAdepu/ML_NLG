@@ -1,0 +1,237 @@
+<segment_id=Geo_ncert_7stnd_8ch_0112>
+#गंगा-ब्रह्मपुत्र के मैदानों में कई बडे शहर एवं कस्बे स्थित हैं।
+gaMgA	1	-	-	-	-	-	-	17:begin
+mExAna_5	3	-	pl	11:k7p	-	-	-	-
+kaI_2	5	-	-	13:quant	-	-	-	-
+badA_6	6	-	-	13:mod	-	-	-	-
+Sahara_2	7	-	-	-	-	-	-	13:op1
+kasbA_2	9	-	pl	-	-	-	-	13:op2
+sWiwa_1	10	-	-	11:k1s	-	-	-	-
+hE_1-pres	11	-	-	0:main	-	-	-	-
+[conj_1]	13	-	-	11:k1	-	-	-	-
+[nc_1]	14	-	-	3:r6	-	-	-	-
+[ne_2]	15	ne	-	-	-	-	-	14:op2
+brahmapuwra	16	-	-	-	-	-	-	15:begin
+[ne_1]	17	ne	-	-	-	-	-	14:op1
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0113>
+#इलाहाबाद, कानपुर, वाराणसी, लखनऊ, पटना एवं कोलकाता जैसे 10 लाख से अधिक आबादी वाले शहर गंगा नदी के तट पर ही स्थित है।
+ilAhAbAxa	1	-	-	-	-	-	-	30:begin
+kAnapura	3	-	-	-	-	-	-	31:begin
+vArANasI	5	-	-	-	-	-	-	32:begin
+laKanaU	7	-	-	-	-	-	-	33:begin
+patanA	9	-	-	-	-	-	-	34:begin
+kolakAwA	11	-	-	-	-	-	-	35:begin
+1000000	13	numex	-	36:quantmore	-	-	-	-
+Sahara_1	19	-	-	27:k1	-	-	-	-
+gaMgA	20	-	-	-	-	-	-	37:begin
+naxI_1	21	-	-	23:r6	-	-	-	-
+wata_1	23	-	-	27:k7p	-	hI_1	-	-
+sWiwa_2	26	-	kqw	27:k1s	-	-	-	-
+hE_1-pres	27	-	-	0:main	-	-	-	-
+[conj_1]	29	-	-	19:re	-	-	-	-
+[ne_1]	30	place	-	-	-	-	-	29:op1
+[ne_2]	31	place	-	-	-	-	-	29:op2
+[ne_3]	32	place	-	-	-	-	-	29:op3
+[ne_4]	33	place	-	-	-	-	-	29:op4
+[ne_5]	34	place	-	-	-	-	-	29:op5
+[ne_6]	35	place	-	-	-	-	-	29:op6
+AbAxI_1	36	-	mawup	19:mod	-	-	-	-
+[ne_7]	37	ne	-	21:rs	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0114a>
+#इन शहरों तथा यहाँ स्थित उद्योगों का गंदा पानी बहकर नदी में ही जाता है ।
+$wyax	1	-	-	17:dem	-	proximal	-	-
+Sahara_2	2	-	pl	-	-	-	-	17:op1
+$wyax	4	-	-	5:k7p	2:coref	-	-	-
+sWiwa_2	5	-	-	6:mod	-	-	-	-
+uxyoga_1	6	-	pl	-	-	-	-	17:op2
+gaMxA_9	8	-	-	9:mod	-	-	-	-
+pAnI_1	9	-	-	18:k1	-	-	-	-
+baha_1	10	-	-	18:rpk	-	-	-	-
+naxI_1	11	-	-	18:k7p	-	hI_1	-	-
+[conj_1]	17	-	-	9:r6	-	-	-	-
+jA_1-wA_hE_1	18	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0114b>
+#जिससे नदी प्रदूषित होती है।
+naxI_1	2	-	-	4:k1	-	-	-	-
+praxURiwa_1	3	-	-	4:k1s	-	-	-	-
+ho_1-wA_hE_1	4	-	-	0:main	Geo_ncert_7stnd_8ch_0114a.18:pariNAma	-	-	-
+%affirmative
+</segment_id>
+
+
+
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0115a>
+#आप यह देख सकते हैं।
+$addressee	1	anim	-	3:k1	-	respect	-	-
+$wyax	2	-	-	3:k2	Geo_ncert_7stnd_8ch_0115b.9:coref	proximal	-	-
+xeKa_1-0_sakawA_hE_1	3	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0115b>
+#कि गंगा-ब्रह्मपुत्र बेसिन में यातायात के चार मार्ग सुविकसित हैं।
+gaMgA	1	-	-	-	-	-	-	14:begin
+besina	2	-	-	-	-	-	-	10:inside
+yAwAyAwa_4	4	-	-	7:r6	-	-	-	-
+4	6	numex	-	7:card	-	-	-	-
+mArga_1	7	-	-	9:k1	-	-	-	-
+suvikasiwa_1	8	-	-	9:k1s	-	-	-	-
+hE_1-pres	9	-	-	0:main	-	-	-	-
+[ne_3]	10	-	-	9:k7p	-	-	-	-
+[nc_1]	11	-	-	-	-	-	-	10:begin
+[ne_2]	12	ne	-	-	-	-	-	11:op2
+brahmapuwra	13	-	-	-	-	-	-	12:begin
+[ne_1]	14	ne	-	-	-	-	-	11:op1
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0116>
+#मैदानी इलाकों के लोग सडकमार्ग एवं रेलमार्ग द्वारा एक स्थान से दूसरे स्थान तक जाते हैं।
+mExAnI_1	1	-	-	2:mod	-	-	-	-
+ilAkA_1	2	-	pl	4:r6	-	-	-	-
+loga_1	4	anim	-	15:k1	-	-	-	-
+sadakamArga_1	5	-	-	-	-	-	-	19:op1
+relamArga_1	7	-	-	-	-	-	-	19:op2
+1	9	numex	-	10:card	-	-	-	-
+sWAna_1	10	-	-	15:k5	-	-	-	-
+xUsarA_3	12	-	-	13:ord	-	-	-	-
+sWAna_1	13	-	-	15:k2p	-	waka_1	-	-
+jA_1-wA_hE_1	15	-	-	0:main	-	-	-	-
+[conj_1]	19	-	-	15:k3	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0117>
+#नदी के तटीय क्षेत्रों में जलमार्ग यातायात का प्रभावशाली माध्यम है।
+naxI_1	1	-	-	4:r6	-	-	-	-
+watIya_1	3	-	-	4:mod	-	-	-	-
+kRewra_4	4	-	pl	11:k7p	-	-	-	-
+jalamArga_2	6	-	-	11:k1	-	-	-	-
+yAwAyAwa_4	7	-	-	11:rt	-	-	-	-
+praBAvaSAlI_1	9	-	-	10:mod	-	-	-	-
+mAXyama_3	10	-	-	11:k1s	-	-	-	-
+hE_1-pres	11	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0118>
+#कोलकाता हुगली नदी पर स्थित एक महत्त्वपूर्ण पत्तन है।
+kolakAwA	1	-	-	-	-	-	-	10:begin
+hugalI	2	-	-	-	-	def	-	11:begin
+naxI_1	3	-	-	5:k7p	-	-	-	-
+sWiwa_1	5	-	-	8:mod	-	-	-	-
+eka_2	6	-	-	8:quant	-	-	-	-
+mahawwvapUrNa_1	7	-	-	8:mod	-	-	-	-
+pawwana_4	8	-	-	9:k1s	-	-	-	-
+hE_1-pres	9	-	-	0:main	-	-	-	-
+[ne_1]	10	place	-	9:k1	-	-	-	-
+[ne_2]	11	ne	-	3:rs	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0119>
+#मैदानी क्षेत्र में कई बडे हवाई पत्तन भी स्थित हैं।
+mExAnI_2	1	-	-	2:mod	-	-	-	-
+kRewra_5	2	-	-	10:k7p	-	-	-	-
+kaI_1	4	-	-	12:quant	-	-	-	-
+badA_6	5	-	-	12:mod	-	-	-	-
+havAI_4	6	-	-	-	-	-	-	12:mod
+pawwana_4	7	-	-	-	-	-	-	12:head
+sWiwa_1	9	-	-	10:k1s	-	-	-	-
+hE_1-pres	10	-	-	0:main	-	-	-	-
+[nc_1]	12	-	-	10:k1	-	BI_1	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0120>
+#पर्यटन इस बेसिन की एक महत्त्वपूर्ण क्रिया है।
+paryatana_2	1	-	-	8:k1	-	-	-	-
+$wyax	2	-	-	3:dem	-	proximal	-	-
+besina_1	3	-	-	7:r6	-	-	-	-
+eka_2	5	-	-	7:quant	-	-	-	-
+mahawwvapUrNa_1	6	-	-	7:mod	-	-	-	-
+kriyA_11	7	-	-	8:k1s	-	-	-	-
+hE_1-pres	8	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0121>
+#आगरा में यमुना के किनारे स्थित ताजमहल, इलाहाबाद में गंगा एवं यमुना नदी का संगम, उत्तर प्रदेश एवं बिहार में बोद्ध स्तूप, लखनऊ का इमामबाडा, असम का काजीरंगा एवं मानस वन्य प्राणी अभयवन तथा अरुणाचल प्रदेश की विशिष्ट जनजातीय संस्कृति जैसे कई दर्शनीय स्थल हैं ।
+AgarA	1	-	-	-	-	-	-	55:begin
+yamunA	3	-	-	-	-	-	-	56:begin
+kinAre_1	5	-	-	-	-	-	-	73:part
+sWiwa_1	6	-	-	57:mod	-	-	-	-
+wAjamahala	7	-	-	-	-	-	-	57:begin
+ilAhAbAxa	9	-	-	-	-	-	-	58:begin
+gaMgA	11	-	-	-	-	-	-	59:begin
+yamunA	13	-	-	-	-	-	-	60:begin
+naxI_1	14	-	-	-	-	-	-	76:head
+saMgama_1	16	-	-	-	-	-	-	54:op2
+uwwara	18	-	-	-	-	-	-	51:begin
+praxeSa	19	-	-	-	-	-	-	51:inside
+bihAra	21	-	-	-	-	-	-	61:begin
+boxXa_1	23	-	-	-	-	-	-	52:mod
+swUpa_1	24	-	-	-	-	-	-	52:head
+laKanaU	26	-	-	-	-	-	-	62:begin
+imAmabAdA	28	-	-	-	-	-	-	63:begin
+asama	30	-	-	-	-	-	-	64:begin
+kAjIraMgA	32	-	-	-	-	-	-	65:begin
+mAnasa_1	34	-	-	-	-	-	-	66:begin
+vanya_1	35	-	-	-	-	-	-	67:mod
+prANI_1	36	-	-	-	-	-	-	67:head
+aBayavana	37	-	-	-	-	-	-	68:head
+aruNAcala	39	-	-	-	-	-	-	53:begin
+praxeSa	40	-	-	-	-	-	-	53:inside
+viSiRta_1	42	-	-	69:mod	-	-	-	-
+janajAwIya_1	43	-	-	-	-	-	-	69:mod
+saMskqwi_1	44	-	-	-	-	-	-	69:head
+kaI_1	46	-	-	48:quant	-	-	-	-
+xarSanIya_1	47	-	-	48:mod	-	-	-	-
+sWala_1	48	-	-	49:k1	-	-	-	-
+hE_1	49	-	-	0:main	-	-	-	-
+[ne_7]	51	place	-	-	-	-	-	71:op1
+[nc_1]	52	-	-	-	-	-	-	75:part
+[ne_2]	53	place	-	69:r6	-	-	-	-
+[conj_1]	54	-	-	48:re	-	-	-	-
+[ne_1]	55	place	-	-	-	-	-	73:whole
+[ne_2]	56	ne	-	5:rdl	-	-	-	-
+[ne_3]	57	ne	-	-	-	-	-	54:op1
+[ne_4]	58	ne	-	-	-	-	-	74:whole
+[ne_5]	59	ne	-	-	-	-	-	78:mod
+[ne_6]	60	ne	-	-	-	-	-	76:mod
+[ne_8]	61	place	-	-	-	-	-	71:op2
+[ne_9]	62	place	-	63:r6	-	-	-	-
+[ne_10]	63	ne	-	-	-	-	-	54:op4
+[ne_11]	64	place	-	68:r6	-	-	-	-
+[ne_12]	65	ne	-	-	-	-	-	72:op1
+[ne_13]	66	ne	-	-	-	-	-	72:op2
+[nc_2]	67	-	-	-	-	-	-	68:mod
+[nc_3]	68	-	-	-	-	-	-	54:op5
+[nc_4]	69	-	-	-	-	-	-	54:op6
+[conj_2]	70	-	-	-	-	-	-	74:part
+[conj_3]	71	-	-	-	-	-	-	75:whole
+[conj_4]	72	-	-	68:mod	-	-	-	-
+[spatial_1]	73	-	-	6:k7p	-	-	-	-
+[spatial_2]	74	-	-	16:r6	-	-	-	-
+[spatial_3]	75	-	-	-	-	-	-	54:op3
+[nc_5]	76	-	-	-	-	-	-	70:op2
+naxI_2	77	-	-	-	-	-	-	78:head
+[nc_6]	78	-	-	-	-	-	-	70:op1
+%affirmative
+</segment_id>
+
+
+
+
+

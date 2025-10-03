@@ -1,0 +1,16 @@
+# USR-NLG Paragraph Generation Results
+# Source: data/test/input.txt
+# Language: english
+# Mode: zero_shot
+# Total items: 1
+# Successful batches: 1/1
+# Generated on: 2025-09-25 15:46:47
+# Segment Order: Geo_ncert_7stnd_8ch_0112|Geo_ncert_7stnd_8ch_0113|Geo_ncert_7stnd_8ch_0114a|Geo_ncert_7stnd_8ch_0114b|Geo_ncert_7stnd_8ch_0115a|Geo_ncert_7stnd_8ch_0115b|Geo_ncert_7stnd_8ch_0116|Geo_ncert_7stnd_8ch_0117|Geo_ncert_7stnd_8ch_0118|Geo_ncert_7stnd_8ch_0119|Geo_ncert_7stnd_8ch_0120|Geo_ncert_7stnd_8ch_0121
+
+sentence_ids: Geo_ncert_7stnd_8ch_0112|Geo_ncert_7stnd_8ch_0113|Geo_ncert_7stnd_8ch_0114a|Geo_ncert_7stnd_8ch_0114b|Geo_ncert_7stnd_8ch_0115a|Geo_ncert_7stnd_8ch_0115b|Geo_ncert_7stnd_8ch_0116|Geo_ncert_7stnd_8ch_0117|Geo_ncert_7stnd_8ch_0118|Geo_ncert_7stnd_8ch_0119|Geo_ncert_7stnd_8ch_0120|Geo_ncert_7stnd_8ch_0121
+type: paragraph
+segments: 12
+original: गंगा-ब्रह्मपुत्र के मैदानों में कई बडे शहर एवं कस्बे स्थित हैं। | इलाहाबाद, कानपुर, वाराणसी, लखनऊ, पटना एवं कोलकाता जैसे 10 लाख से अधिक आबादी वाले शहर गंगा नदी के तट पर ही स्थित है। | इन शहरों तथा यहाँ स्थित उद्योगों का गंदा पानी बहकर नदी में ही जाता है । | जिससे नदी प्रदूषित होती है। | आप यह देख सकते हैं। | कि गंगा-ब्रह्मपुत्र बेसिन में यातायात के चार मार्ग सुविकसित हैं। | मैदानी इलाकों के लोग सडकमार्ग एवं रेलमार्ग द्वारा एक स्थान से दूसरे स्थान तक जाते हैं। | नदी के तटीय क्षेत्रों में जलमार्ग यातायात का प्रभावशाली माध्यम है। | कोलकाता हुगली नदी पर स्थित एक महत्त्वपूर्ण पत्तन है। | मैदानी क्षेत्र में कई बडे हवाई पत्तन भी स्थित हैं। | पर्यटन इस बेसिन की एक महत्त्वपूर्ण क्रिया है। | आगरा में यमुना के किनारे स्थित ताजमहल, इलाहाबाद में गंगा एवं यमुना नदी का संगम, उत्तर प्रदेश एवं बिहार में बोद्ध स्तूप, लखनऊ का इमामबाडा, असम का काजीरंगा एवं मानस वन्य प्राणी अभयवन तथा अरुणाचल प्रदेश की विशिष्ट जनजातीय संस्कृति जैसे कई दर्शनीय स्थल हैं ।
+generated: In the Ganga plain, several big cities and towns are situated. Allahabad, Kanpur, Varanasi, Lucknow, Patna, and Kolkata are cities with a population of 1,000,000, situated on the bank of the Ganga river. These cities and the industries situated here cause the dirty water to flow into the river. Therefore, the river is getting polluted. You can see that the Ganga Brahmaputra basin has well-developed means of transport. In this basin, people go from one place to another by roadways and railways. Waterways are an effective means of transport in the riverine areas. Kolkata is an important port situated on the Hugli river. Several big airports are also situated in the plain area. Tourism is an important activity in this basin. Agra is situated on the bank of the Yamuna river, the Taj Mahal, Allahabad, the confluence of the Ganga and Yamuna rivers, Uttar Pradesh, Bihar, the Buddhist stupa, Lucknow, the Imambara, Assam, the Kaziranga and Manas, the wildlife sanctuary, and Arunachal Pradesh, with its distinct tribal culture, are several worth-seeing places.
+==================================================
+

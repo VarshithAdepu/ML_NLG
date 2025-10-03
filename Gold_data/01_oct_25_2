@@ -1,0 +1,261 @@
+
+<segment_id=Geo_ncert_7stnd_3ch_0010>
+#प्लेट की इस गति के कारण पृथ्वी की सतह पर परिवर्तन होता है।
+pleta_1	1	-	-	3:r6	-	-	-	-
+$wyax	2	-	-	3:dem	-	proximal	-	-
+gawi_2	3	-	-	7:rh	-	-	-	-
+pqWvI_1	4	-	-	5:r6	-	-	-	-
+sawaha_1	5	-	-	7:k7p	-	-	-	-
+parivarwana_1	6	-	-	7:k1	-	-	-	-
+ho_1-wA_hE_1	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0011>
+#पृथ्वी की गति को उन बलों के आधर पर विभाजित किया गया है जिनके कारण ये गतियाँ उत्पन्न होती हैं।
+pqWvI_1	1	-	-	2:r6	-	-	-	-
+gawi_2	2	-	-	7:k2	-	-	-	-
+$wyax	3	-	-	4:dem	-	distal	-	-
+bala_3	4	-	pl	7:k7	-	-	-	-
+viBAjiwa_1	5	-	-	-	-	-	-	7:kriyAmUla
+kara_1-yA_jA_yA_hE_1	6	-	-	-	-	-	-	7:verbalizer
+[cp_1]	7	-	-	0:main	-	-	-	-
+$yax	8	-	-	13:rh	4:coref	-	-	-
+$wyax	9	-	-	10:dem	-	proximal	-	-
+gawi_2	10	-	pl	13:k1	-	-	-	-
+uwpanna_1	11	-	-	-	-	-	-	13:kriyAmUla
+ho_1-wA_hE_1	12	-	-	-	-	-	-	13:verbalizer
+[cp_1]	13	-	-	4:rcdelim	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0012a>
+#जो बल पृथ्वी के आंतरिक भाग में घटित होते हैं उन्हें अंतर्जनित बल एंडोजेनिक फोर्स कहते हैं ।
+$yax	1	-	-	2:dem	-	-	-	-
+bala_3	2	-	-	8:k1	-	-	-	-
+pqWvI_1	3	-	-	5:r6	-	-	-	-
+AMwarika_1	4	-	-	5:mod	-	-	-	-
+BAga_2	5	-	-	8:k7p	-	-	-	-
+Gatiwa_1	6	-	-	8:k1s	-	-	-	-
+ho_1-wA_hE_1	8	-	-	9:rcdelim	-	-	-	-
+$wyax	9	-	-	16:k2	8:coref	distal	-	-
+aMwarjaniwa_2	10	-	-	-	-	-	-	12:mod
+bala_3	11	-	-	-	-	-	-	12:head
+[nc_1]	12	-	-	16:k2s	-	-	-	-
+^eMdojenika_1	13	-	-	-	-	-	-	15:mod
+Porsa_1	14	-	-	-	-	-	-	15:head
+[nc_2]	15	-	-	12:rs	-	-	-	-
+kaha_1-wA_hE_1	16	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0012b>
+#एवं जो बल पृथ्वी की सतह पर उत्पन्न होते हैं उन्हें बहिर्जनिक बल एक्सोजेनिक फोर्स कहते हैं।
+$yax	1	-	-	2:dem	-	-	-	-
+bala_3	2	-	-	6:k1	-	-	-	-
+pqWvI_1	3	-	-	4:r6	-	-	-	-
+sawaha_1	4	-	-	6:k7p	-	-	-	-
+uwpanna_4	5	-	-	-	-	-	-	6:kriyAmUla
+ho_1-wA_hE_1	15	-	-	-	-	-	-	6:verbalizer	
+[cp_1]	6	-	-	7:rcdelim	-	-	-	-	
+$wyax	7	-	-	14:k2	6:coref	distal	-	-
+bahirjanika_1	8	-	-	-	-	-	-	10:mod
+bala_3	9	-	-	-	-	-	-	10:head
+[nc_1]	10	-	-	14:k2s	-	-	-	-
+^eksojenika_1	11	-	-	-	-	-	-	13:mod
+Porsa_1	12	-	-	-	-	-	-	13:head
+[nc_2]	13	-	-	10:rs	-	-	-	-
+kaha_1-wA_hE_1	14	-	-	0:main	Geo_ncert_7stnd_3ch_0012a.16:samuccaya	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0013>
+#अंतर्जनित बल कभी आकस्मिक गति उत्पन्न करते हैं तो कभी धीमी।
+aMwarjaniwa_2	1	-	-	2:mod	-	-	-	-
+bala_3	2	-	-	8:k1	-	-	-	-
+kaBI_1	3	-	-	5:freq	-	-	-	-
+Akasmika_1	4	-	-	5:mod	-	-	-	-
+gawi_2	5	-	-	-	-	-	-	12:op1
+uwpanna_4	6	-	-	-	-	-	-	8:kriyAmUla
+kara_1-wA_hE_1	7	-	-	-	-	-	-	8:verbalizer
+[cp_1]	8	-	-	0:main	-	-	-	-
+kaBI_1	9	-	-	11:freq	-	wo_3	-	-
+XImI_1	10	-	-	11:mod	-	-	-	-
+gawi_2	11	-	-	-	-	-	-	12:op2
+[conj_1]	12	-	-	8:k2	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0014>
+#भूकंप एवं ज्वालामुखी जैसी आकस्मिक गति के कारण पृथ्वी की सतह पर अत्यधिक हानि होती है।
+BUkaMpa_1	1	-	-	-	-	-	-	3:op1
+jvAlAmuKI_1	2	-	-	-	-	-	-	3:op2
+[conj_1]	3	-	-	5:re	-	-	-	-
+Akasmika_1	4	-	-	5:mod	-	-	-	-
+gawi_2	5	-	-	10:rh	-	-	-	-
+pqWvI_1	6	-	-	7:r6	-	-	-	-
+sawaha_1	7	-	-	10:k7p	-	-	-	-
+awyaXika_3	8	-	-	9:quant	-	-	-	-
+hAni_4	9	-	-	10:k1	-	-	-	-
+ho_1-wA_hE_1	10	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+
+
+<segment_id=Geo_ncert_7stnd_3ch_0015H>
+#स्थलमंडलीय प्लेट।
+sWalamaMdalIya_1	1	-	-	2:mod	-	-	-	-
+pleta_1	2	-	-	0:main	-	-	-	-
+%heading
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0016>
+#भू-पर्पटी में अनेक बडी एवं कुछ छोटी कठोर, असमान-आकार की प्लेटें होती हैं जिन पर महाद्वीप एवं महासागर की सतहें टिकी हैं।
+BU+parpatI_1	1	-	-	14:k7p	-	-	-	-
+aneka_3	2	-	-	3:quant	-	-	-	-
+badA_6	3	-	-	-	-	-	-	6:op1
+kuCa_1	4	-	-	5:quant	-	-	-	-
+CotA_1	5	-	-	-	-	-	-	6:op2
+[conj_1]	6	-	-	7:mod	-	-	-	-
+AkAra_3	7	-	-	-	-	-	-	12:op1
+kaTora_7	8	-	-	9:mod	-	-	-	-
+prakqwi_4	9	-	-	-	-	-	-	12:op2
+asamAna_2	10	-	-	11:mod	-	-	-	-
+Akqwi	11	-	-	-	-	-	-	12:op3
+[conj_2]	12	-	-	13:r6	-	-	-	-
+pleta_1	13	-	pl	14:k1	-	-	-	-
+ho_1-wA_hE_1	14	-	-	0:main	-	-	-	-
+$yax	15	-	-	21:k7p	13:coref	-	-	-
+mahAxvIpa_1	16	-	-	-	-	-	-	18:op1
+mahAsAgara_1	17	-	-	-	-	-	-	18:op2
+[conj_3]	18	-	-	19:r6	-	-	-	-
+sawaha_4	19	-	pl	21:k1	-	-	-	-
+tika_1	20	-	-	21:k1s	-	-	-	-
+hE_1-pres	21	-	-	13:rcelab	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0017>
+#ज्वालामुखी भू-पर्पटी पर खुला एक ऐसा छिद्र होता है, जिससे पिघले हुए पदार्थ अचानक निकलते हैं।
+jvAlAmuKI_1	1	-	-	8:k1	-	-	-	-
+BU+parpatI_1	2	-	-	3:k7p	-	-	-	-
+Kula_1	3	-	kqw	7:rbks	-	-	-	-
+eka_2	4	-	-	6:quant	-	-	-	-
+$wyax	5	-	-	6:dem	-	proximal	-	-
+prakAra_7	6	-	-	7:r6	-	-	-	-
+Cixra_11	7	-	-	8:k1s	-	-	-	-
+ho_1-wA_hE_1	8	-	-	0:main	-	-	-	-
+$yax	9	-	-	13:k5	1:coref	-	-	-
+piGala_1	10	-	kqw	11:rbks	-	-	-	-
+paxArWa_10	11	-	-	13:k1	-	-	-	-
+acAnaka_1	12	-	-	13:krvn	-	-	-	-
+nikala_1-wA_hE_1	13	-	-	1:rcelab	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0018>
+#इसी प्रकार, स्थलमंडलीय प्लेटों के गति करने पर पृथ्वी की सतह पर कंपन होता है।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+prakAra_4	2	-	-	11:vkvn	-	-	-	-
+sWalamaMdalIya_1	3	-	-	4:mod	-	-	-	-
+pleta_1	4	-	pl	7:k1	-	-	-	-
+gawi_2	5	-	-	-	-	-	-	7:kriyAmUla
+kara_17	6	-	-	-	-	-	-	7:verbalizer
+[cp_1]	7	-	-	11:rh	-	-	-	-
+pqWvI_1	8	-	-	9:r6	-	-	-	-
+sawaha_1	9	-	-	11:k7p	-	-	-	-
+kaMpana_5	10	-	-	11:k1	-	-	-	-
+ho_1-wA_hE_1	11	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0019>
+#यह कंपन पृथ्वी के चारों ओर गति कर सकता है।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+kaMpana_5	2	-	-	7:k1	-	-	-	-
+pqWvI_1	3	-	-	4:r6	-	-	-	-
+cAroM+ora_2	4	-	-	7:k7p	-	-	-	-
+gawi_2	5	-	-	-	-	-	-	7:kriyAmUla
+kara_1-0_sakawA_hE_1	6	-	-	-	-	-	-	7:verbalizer
+[cp_1]	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0020>
+#इस कंपन को भूकंप कहते हैं।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+kaMpana_5	2	-	-	4:k2	-	-	-	-
+BUkaMpa_1	3	-	-	4:k2s	-	-	-	-
+kaha_1-wA_hE_1	4	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0021>
+#भू-पर्पटी के नीचे वह स्थान जहाँ कंपन आरंभ होता है, उद्गम केंद्र कहलाता है।
+BU+parpatI_1	1	-	-	2:rdl	-	-	-	-
+nIce_2	2	-	-	9:k7p	-	-	-	-
+$wyax	3	-	-	4:dem	-	distal	-	-
+sWAna_1	4	-	-	13:k2	-	-	-	-
+$yax	5	-	-	9:k7p	4:coref	-	-	-
+kaMpana_5	6	-	-	9:k1	-	-	-	-
+AraMBa_1	7	-	-	-	-	-	-	9:kriyAmUla
+ho_1-wA_hE_1	8	-	-	-	-	-	-	9:verbalizer
+[cp_1]	9	-	-	4:rcloc	-	-	-	-
+uxgama	10	-	-	-	-	-	-	12:mod
+keMxra_1	11	-	-	-	-	-	-	12:head
+[nc_1]	12	-	-	13:k2s	-	-	-	-
+kahalA_1-wA_hE_1	13	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0022>
+#उद्गम केंद्र के भूसतह पर उसके निकटतम स्थान को अधिकेंद्र कहते हैं।
+uxgama_1	1	-	-	-	-	-	-	3:mod
+keMxra_1	2	-	-	-	-	-	-	3:head
+[nc_1]	3	-	-	4:r6	-	-	-	-
+BU+sawaha_1	4	-	-	9:k7p	-	-	-	-
+$wyax	5	-	-	7:r6	3:coref	distal	-	-
+nikata_1	6	-	superl	7:mod	-	-	-	-
+sWAna_1	7	-	-	9:k2	-	-	-	-
+aXikeMxra_2	8	-	-	9:k2s	-	-	-	-
+kaha_1-wA_hE_1	9	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0023>
+#अधिकेंद्र से कंपन बाहर की ओर तरंगों के रूप में गमन करती हैं।
+aXikeMxra_2	1	-	-	8:k5	-	-	-	-
+kaMpana_5	2	-	-	8:k1	-	-	-	-
+bAhara_2	3	-	-	8:rd	-	-	-	-
+waraMga_1	4	-	pl	5:r6	-	-	-	-
+rUpa_1	5	-	-	8:krvn	-	-	-	-
+gamana_2	6	-	-	-	-	-	-	8:kriyAmUla
+kara_1-wA_hE_1	7	-	-	-	-	-	-	8:verbalizer
+[cp_1]	8	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0024a>
+#अधिकेंद्र के निकटतम भाग में सर्वाधिक हानि होती है ।
+aXikeMxra_2	1	-	-	3:r6	-	-	-	-
+nikata_2	2	-	superl	3:mod	-	-	-	-
+BAga_1	3	-	-	6:k7p	-	-	-	-
+aXika_1	4	-	superl	5:mod	-	-	-	-
+hAni_3	5	-	-	6:k1	-	-	-	-
+ho_1-wA_hE_1	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0024b>
+#एवं अधिकेंद्र से दूरी बढने के साथ भूकंप की तीव्रता धीरे-धीरे कम होती जाती है।
+aXikeMxra_2	1	-	-	3:k5	-	-	-	-
+xUrI_1	2	-	-	3:k2	-	-	-	-
+baDa_4	3	-	-	8:rprop	-	-	-	-
+BUkaMpa_1	4	-	-	5:r6	-	-	-	-
+wIvrawA_4	5	-	-	8:k1	-	-	-	-
+XIre_1	6	-	xviwva	8:krvn	-	-	-	-
+kama_22	7	-	-	8:k1s	-	-	-	-
+ho_1-wA_jA_wA_hE_1	8	-	-	0:main	Geo_ncert_7stnd_3ch_0024a.6:samuccaya	-	-	-
+%affirmative
+</segment_id>

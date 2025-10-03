@@ -1,0 +1,171 @@
+<segment_id=Geo_ncert_7stnd_3ch_0001TITLE>
+#हमारी बदलती पृथ्वी ।
+$speaker	1	-	pl	3:r6	-	-	-	-
+baxala_2	2	-	kqw	3:rvks	-	-	-	-
+pqWvI_1	3	-	-	-	-	-	-	4:begin
+[ne_1]	4	place	-	0:main	-	-	-	-
+%title
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0002a>
+# आप एक रंगीन कागज की छोटी-सी गोली लीजिए ।
+$addressee	1	anim	-	7:k1	-	respect	-	-
+eka_2	2	-	-	4:quant	-	-	-	-
+raMgIna_1	3	-	-	4:mod	-	-	-	-
+kAgaja_1	4	-	-	6:r6	-	-	-	-
+CotA_1	5	-	-	6:mod	-	sA_3	-	-
+golI_1	6	-	-	7:k2	-	-	-	-
+le_1-o_1	7	-	-	0:main	-	-	-	-
+%imperative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0002b>
+#और आप इसे जल के आधे भरे बीकर में रख दीजिए।
+$addressee	1	anim	-	7:k1	-	respect	-	-
+$wyax	2	-	-	7:k2	Geo_ncert_7stnd_3ch_0002a.6:coref	proximal	-	-
+jala_1	3	-	-	6:r6	-	-	-	-
+AXA_1	4	-	-	5:mod	-	-	-	-
+Bara_1	5	-	kqw	6:rbks	-	-	-	-
+bIkara_1	6	-	-	7:k7p	-	-	-	-
+raKa_1-o_1	7	-	-	0:main	Geo_ncert_7stnd_3ch_0002a.7:samuccaya	[shade:xe_1]	-	-
+%imperative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0003>
+#आप बीकर को तिपाई पर रखकर गर्म करें।
+$addressee	1	anim	-	7:k1	-	respect	-	-
+bIkara_1	2	-	-	7:k2	-	-	-	-
+wipAI_1	3	-	-	4:k7p	-	-	-	-
+raKa_1	4	-	-	7:rpk	-	-	-	-
+garma_2	5	-	-	-	-	-	-	7:kriyAmUla
+kara_1-o_1	6	-	-	-	-	-	-	7:verbalizer
+[cp_1]	7	-	-	0:main	-	-	-	-
+%imperative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0004a>
+#आप जल गर्म होने पर आप यह देखेंगे।
+jala_1	1	-	-	3:k1	-	-	-	-
+garma	2	-	-	3:k1s	-	-	-	-
+ho_1	3	-	-	6:rblpk	-	-	-	-
+$addressee	4	anim	-	6:k1	-	respect	-	-
+$wyax	5	-	-	6:k2	Geo_ncert_7stnd_3ch_0004b.7:coref	proximal	-	-
+xeKa_1-gA_1	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0004b>
+#कि गर्म जल की परतों के साथ कागज की गोली भी ऊपर उठती है ।
+garma_1	1	-	-	2:mod	-	-	-	-
+jala_1	2	-	-	3:r6	-	-	-	-
+parawa_1	3	-	pl	7:rask1	-	-	-	-
+kAgaja_1	4	-	-	5:r6	-	-	-	-
+golI_1	5	-	-	7:k1	-	BI_1	-	-
+Upara_4	6	-	-	7:k7p	-	-	-	-
+uTa_1-wA_hE_1	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0004c>
+#और ठंडे पानी की परतों के साथ यह गोली नीचे बैठती है।
+TaMdA_1	1	-	-	2:mod	-	-	-	-
+pAnI_1	2	-	-	3:r6	-	-	-	-
+parawa_1	3	-	pl	7:rask1	-	-	-	-
+$wyax	4	-	-	5:dem	-	proximal	-	-
+golI_1	5	-	-	7:k1	-	-	-	-
+nIce_5	6	-	-	7:k7p	-	-	-	-
+bETa_1-wA_hE_1	7	-	-	0:main	Geo_ncert_7stnd_3ch_0004b.7:samuccaya	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0005>
+#पृथ्वी के अंदर स्थित पिघला हुआ मैग्मा भी इसी प्रकार गति करता है।
+pqWvI_1	1	-	-	2:rdl	-	-	-	-
+aMxara_2	2	-	-	3:k7p	-	-	-	-
+sWiwa_1	3	-	-	5:mod	-	-	-	-
+piGalA_1	4	-	kqw	5:rbks	-	-	-	-
+mEgmA_1	5	-	-	10:k1	-	BI_1	-	-
+$wyax	6	-	-	7:dem	-	proximal	-	-
+prakAra_4	7	-	-	10:krvn	-	-	-	-
+gawi_1	8	-	-	-	-	-	-	10:kriyAmUla
+kara_1-wA_hE_1	9	-	-	-	-	-	-	10:verbalizer
+[cp_2]	10	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0006>
+#स्थलमंडल अनेक प्लेटों में विभाजित है, जिन्हें स्थलमंडलीय प्लेट कहते हैं।
+sWalamaMdala_1	1	-	-	5:k1	-	-	-	-
+aneka_1	2	-	-	3:quant	-	-	-	-
+pleta_1	3	-	pl	4:k7	-	-	-	-
+viBAjiwa_1	4	-	-	5:k1s	-	-	-	-
+hE_1-pres	5	-	-	0:main	-	-	-	-
+$yax	6	-	-	9:k2	3:coref	-	-	-
+sWalamaMdalIya_1	7	-	-	8:mod	-	-	-	-
+pleta_1	8	-	-	9:k2s	-	-	-	-
+kaha_1-wA_hE_1	9	-	-	3:rcelab	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0007a>
+#आपको यह जानकर आश्चर्य होगा।
+$addressee	1	anim	-	6:k4a	-	respect	-	-
+$wyax	2	-	-	3:k2	Geo_ncert_7stnd_3ch_0007b.7:coref	proximal	-	-
+jAna_10	3	-	-	6:rpk	-	-	-	-
+AScarya_2	4	-	-	-	-	-	-	6:kriyAmUla
+ho_1-gA_1	5	-	-	-	-	-	-	6:verbalizer
+[cp_1]	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0007b>
+#कि ये प्लेट हमेशा धीमी गति से चारों तरफ घूमती रहती हैं - प्रत्येक वर्ष केवल कुछ मिलीमीटर के लगभग।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+pleta_1	2	-	-	7:k1	-	-	-	-
+hameSA_1	3	-	-	7:freq	-	-	-	-
+XImA_1	4	-	-	5:mod	-	-	-	-
+gawi_3	5	-	-	7:krvn	-	-	-	-
+cAroM+waraPa_1	6	-	-	7:rd	-	-	-	-
+GUma_1-wA_rahawA_hE_1	7	-	-	0:main	-	-	-	-
+1	8	-	-	-	-	-	-	12:count
+varRa_1	9	-	-	-	-	-	-	12:unit_every
+kuCa_2	10	-	-	-	-	kevala_1	-	12:count
+milImItara_1	11	-	-	-	-	lagaBaga_1	-	12:unit_value
+[rate_1]	12	-	-	5:rs	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0008>
+#पृथ्वी के अंदर पिघले हुए मैग्मा में होने वाली गति के कारण ऐसा होता है।
+pqWvI_1	1	-	-	2:rdl	-	-	-	-
+aMxara_2	2	-	-	5:k7p	-	-	-	-
+piGala_1	3	-	kqw	4:rbks	-	-	-	-
+mEgmA_1	4	-	-	5:k7p	-	-	-	-
+ho_2	5	-	-	6:mod	-	-	-	-
+gawi_2	6	-	-	9:rh	-	-	-	-
+$wyax	7	-	-	8:dem	-	-	-	-
+prakAra_5	8	-	-	9:k1	-	-	-	-
+ho_1-wA_hE_1	9	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0009a>
+#पृथ्वी के अंदर पिघला हुआ मैग्मा एक वृत्तीय रूप में घूमता रहता है।
+pqWvI_1	1	-	-	2:rdl	-	-	-	-
+aMxara_2	2	-	-	8:k7p	-	-	-	-
+piGalA_1	3	-	kqw	4:rbks	-	-	-	-
+mEgmA_1	4	-	-	8:k1	-	-	-	-
+eka_2	5	-	-	7:quant	-	-	-	-
+vqwwIya_1	6	-	-	7:mod	-	-	-	-
+rUpa_1	7	-	-	8:krvn	-	-	-	-
+GUma_1-wA_rahawA_hE_1	8	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_3ch_0009b>
+#जैसा कि क्रियाकलाप में दिखाया गया है।
+kriyAkalApa_1 2	-	-	4:k7p - -	-	-
+$wyax 3	- - 4:k2 - proximal - -
+xiKA_1-yA_jA_yA_hE_1 4 - - 0:main	Geo_ncert_7stnd_3ch_0009a.8:uxAharaNasvarUpa	-	-	-
+%pass_affirmative
+</segment_id>

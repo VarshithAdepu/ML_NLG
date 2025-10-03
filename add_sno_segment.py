@@ -32,4 +32,4 @@ def extract_sentences_to_excel(input_path, output_path):
     print(f"✅ Extracted {len(sentences)} sentences to {output_path}")
 
 # Example usage:
-extract_sentences_to_excel("./Gold_data/17_sep_25.txt", "Original_Segments.xlsx")
+extract_sentences_to_excel("./Gold_data/24_sep_25_Q_n_A.txt", "Original_Segments.xlsx")

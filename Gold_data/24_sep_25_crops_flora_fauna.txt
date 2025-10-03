@@ -1,0 +1,343 @@
+<segment_id=Geo_ncert_7stnd_8ch_0078>
+#यहाँ की मिट्टी उपजाऊ है।
+$wyax	3	-	-	5:r6	Geo_ncert_7stnd_8ch_0077a.6:coref	proximal	-	-
+mittI_2	5	-	-	7:k1	-	-	-	-
+upajAU_1	6	-	-	7:k1s	-	-	-	-
+hE_1-pres	7	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0079>
+#जिन स्थानों पर फसल उगाने के लिए समतल भूमि उपलब्ध् है वहाँ के लोगों का मुख्य व्यवसाय कृषि है।
+$yax	1	-	-	2:dem	-	-	-	-
+sWAna_1	2	-	pl	11:k7p	-	-	-	-
+Pasala_2	4	-	-	5:k2	-	-	-	-
+ugA_1	5	-	-	11:rt	-	-	-	-
+samawala_3	8	-	-	9:mod	-	-	-	-
+BUmi_1	9	-	-	11:k1	-	-	-	-
+upalabX_1	10	-	-	11:k1s	-	-	-	-
+hE_1-pres	11	-	-	12:rcloc	-	-	-	-
+$wyax	12	-	-	14:r6	2:coref	distal	-	-
+loga_2	14	-	pl	17:r6	-	-	-	-
+muKya_18	16	-	-	17:mod	-	-	-	-
+vyavasAya_4	17	-	-	19:k1	-	-	-	-
+kqRi_1	18	-	-	19:k1s	-	-	-	-
+hE_1-pres	19	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0080>
+#धान यहाँ की मुख्य फसल है।
+XAna_1	1	-	-	6:k1	-	-	-	-
+$wyax	2	-	-	6:k7p	Geo_ncert_7stnd_8ch_0079.2:coref	proximal	-	-
+muKya_18	4	-	-	5:mod	-	-	-	-
+Pasala_2	5	-	-	6:k1s	-	def	-	-
+hE_1-pres	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0081a>
+#चूँकि धान की खेती के लिए पर्याप्त जल की आवश्यकता होती है।
+XAna_1	1	-	-	3:r6	-	-	-	-
+KewI_2	3	-	-	10:rt	-	-	-	-
+paryApwa_2	6	-	-	7:mod	-	-	-	-
+jala_1	7	-	-	9:r6	-	-	-	-
+AvaSyakawA_7	9	-	-	10:k1	-	-	-	-
+ho_1-wA_hE_1	10	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0081b>
+#यह उसी क्षेत्र में उगाया जाता है जहाँ अधिक वर्षा होती है।
+$wyax	1	-	-	5:k2	Geo_ncert_7stnd_8ch_0081a.1:coref	proximal	-	-
+$wyax	2	-	-	3:dem	-	distal	-	-
+kRewra_5	3	-	-	5:k7p	-	def	-	-
+ugA_1-yA_jA_wA_hE_1	5	-	-	0:main	-	-	-	-
+$yax	8	-	-	11:k7p	3:coref	-	-	-
+varRA_2	10	-	-	11:k1	-	-	-	-
+ho_1-wA_hE_1	11	-	-	3:rcloc	-	-	-	-
+aXika_13	12	-	-	10:quant	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0082>
+#यहाँ उगायी जाने वाली अन्य फसलें गेहूँ, मक्का, ज्वार, चना एवं बाजरा है।
+$wyax	1	-	-	2:k7p	Geo_ncert_7stnd_8ch_0079.2:coref	distal	-	-
+ugA_1	2	-	-	6:mod	-	-	-	-
+anya_1	5	-	-	6:mod	-	-	-	-
+Pasala_2	6	-	pl	16:k1	-	-	-	-
+gehUz_1	7	-	-	-	-	-	-	18:op1
+makkA_1	9	-	-	-	-	-	-	18:op2
+jvAra_3	11	-	-	-	-	-	-	18:op3
+canA_1	13	-	-	-	-	-	-	18:op4
+bAjarA_1	15	-	-	-	-	-	-	18:op5
+hE_1-pres	16	-	-	0:main	-	-	-	-
+[conj_1]	18	-	-	16:k1s	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0083>
+#गन्ना एवं जूट जैसी नगदी फसलें भी उगायी जाती हैं।
+gannA_1	1	-	-	-	-	-	-	12:op1
+jUta_1	3	-	-	-	-	-	-	12:op2
+nagaxI_1	5	-	-	6:mod	-	-	-	-
+Pasala_2	6	-	pl	8:k2	-	BI_1	-	-
+ugA_1-yA_jA_wA_hE_1	8	-	-	0:main	-	-	-	-
+[conj_1]	12	-	-	6:re	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0084>
+#मैदान के कुछ क्षेत्रों में केले के बागान भी देखे जाते हैं।
+mExAna_5	1	-	-	4:r6	-	def	-	-
+kuCa_1	3	-	-	4:quant	-	-	-	-
+kRewra_5	4	-	pl	10:k7p	-	-	-	-
+kelA_1	6	-	pl	8:r6	-	-	-	-
+bAgAna_1	8	-	-	10:k2	-	BI_1	-	-
+xeKa_1-yA_jA_wA_hE_1	10	-	-	0:main	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0085>
+#पश्चिम बंगाल एवं असम में चाय के बागान मिलते है।
+paScima	1	-	-	-	-	-	-	14:begin
+baMgAla	2	-	-	-	-	-	-	14:inside
+asama	4	-	-	-	-	-	-	15:begin
+cAya_1	6	-	-	8:r6	-	-	-	-
+bAgAna_1	8	-	-	9:k1	-	-	-	-
+mila_1-wA_hE_1	9	-	-	0:main	-	-	-	-
+[conj_1]	13	-	-	9:k7p	-	-	-	-
+[ne_1]	14	place	-	-	-	-	-	13:op1
+[ne_2]	15	place	-	-	-	-	-	13:op2
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0086>
+#बिहार एवं असम के कुछ भागों में सिल्क के कीडों का संवर्धन कर सिल्क का उत्पादन किया जाता है।
+bihAra	1	-	-	-	-	-	-	24:begin
+asama	3	-	-	-	-	-	-	25:begin
+kuCa_1	5	-	-	6:quant	-	-	-	-
+BAga_2	6	-	pl	22:k7p	-	-	-	-
+^silka_1	8	-	-	10:r6	-	-	-	-
+kIdA_1	10	-	pl	21:k2	-	-	-	-
+saMvarXana_1	12	-	-	-	-	-	-	21:kriyAmUla
+kara_1	13	-	pl	-	-	-	-	21:verbalizer
+^silka_1	14	-	-	22:k2	-	-	-	-
+uwpAxana_3	16	-	-	-	-	-	-	22:kriyAmUla
+kara_1-yA_jA_wA_hE_1	17	-	-	-	-	-	-	22:verbalizer
+[cp_1]	21	-	-	22:rpk	-	-	-	-
+[cp_2]	22	-	-	0:main	-	-	-	-
+[conj_1]	23	-	-	6:r6	-	-	-	-
+[ne_1]	24	place	-	-	-	-	-	23:op1
+[ne_2]	25	place	-	-	-	-	-	23:op2
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0087>
+#मंद ढलान वाले पर्वतों एवं पहाडियों पर वेदिकाओं में फसलें उगायी जाती हैं।
+maMxa_15	1	-	-	2:mod	-	-	-	-
+DalAna_1	2	-	mawupa	15:mod	-	-	-	-
+parvawa_1	4	-	pl	-	-	-	-	15:op1
+pahAdI_1	6	-	pl	-	-	-	-	15:op2
+vexikA_3	8	-	pl	-	-	-	-	16:part
+Pasala_2	10	-	pl	11:k2	-	-	-	-
+ugA_1-yA_jA_wA_hE_1	11	-	-	0:main	-	-	-	-
+[conj_1]	15	-	-	-	-	-	-	16:whole
+[spatial_1]	16	-	-	11:k7p	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+
+
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0088>
+#विभिन्न भू-आकृतियों के अनुसार वनस्पति में भी विभिन्नता पायी जाती है।
+viBinna_9	1	-	-	2:mod	-	-	-	-
+BU+Akqwiya_1	2	-	pl	9:k7a	-	-	-	-
+vanaspawi_2	5	-	-	9:k7	-	BI_1	-	-
+viBinnawA_1	8	-	-	9:k2	-	-	-	-
+pA_1-yA_jA_wA_hE_1	9	-	-	0:main	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0089>
+#गंगा-ब्रह्मपुत्र के मैदानों में सागवान, साखू एवं पीपल के साथ उष्णकटिबंधीय पर्णपाती पेड भी पाए जाते हैं।
+gaMgA	1	-	-	-	-	-	-	22:begin
+mExAna_5	3	-	pl	16:k7p	-	-	-	-
+sAgavAna_1	5	-	-	-	-	-	-	21:op1
+sAKU_1	7	-	-	-	-	-	-	21:op2
+pIpala_1	9	-	-	-	-	samAveSI	-	21:op3
+uRNakatibaMXIya_1	12	-	-	24:mod	-	-	-	-
+parNapAwI_1	13	-	-	-	-	-	-	24:mod
+peda_1	14	-	-	-	-	-	-	24:head
+pA_1-yA_jA_wA_hE_1	16	-	-	0:main	-	-	-	-
+[conj_1]	21	-	-	16:k2	-	-	-	-
+[ne_1]	22	place	-	3:r6	-	-	-	-
+brahmapuwra	23	-	-	-	-	-	-	22:inside
+[nc_1]	24	-	-	-	-	BI_2	-	21:op4
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0090>
+#ब्रह्मपुत्र के मैदानी क्षेत्रों में घने बाँस के घने झुरमुट पाए जाते हैं।
+brahmapuwra	1	-	-	-	-	-	-	12:begin
+mExAnI_2	3	-	-	4:mod	-	-	-	-
+kRewra_5	4	-	pl	11:k7p	-	-	-	-
+Gana_1	6	-	-	7:mod	-	-	-	-
+bAzsa_1	7	-	-	10:r6	-	-	-	-
+Gana_1	9	-	-	10:mod	-	-	-	-
+Juramuta_2	10	-	-	11:k2	-	-	-	-
+pA_1-yA_jA_wA_hE_1	11	-	-	0:main	-	-	-	-
+[ne_1]	12	place	-	4:r6	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0091>
+#डेल्टा क्षेत्र मैंग्रोव वन से घिरा है।
+deltA_1	1	-	-	-	-	-	-	7:mod
+kRewra_5	2	-	-	-	-	-	-	7:head
+mEMgrova_1	3	-	-	-	-	-	-	8:mod
+vana_2	4	-	-	-	-	-	-	8:head
+Gira_1	10	-	kqw	6:k1s	-	-	-	-
+hE_1-pres	6	-	-	0:main	-	-	-	-
+[nc_1]	7	-	-	6:k1	-	def	-	-
+[nc_2]	8	-	-	6:k3	-	def	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0092>
+#उत्तराखंड, सिक्किम एवं अरुणाचल प्रदेश की ठंडी जलवायु एवं तीव्र ढाल वाले भागों में चीड, देवदार एवं फर जैसे शकुंधारी पेड पाए जाते हैं।
+uwwarAKaMda	1	-	-	-	-	-	-	31:begin
+sikkima	3	-	-	-	-	-	-	32:begin
+aruNAcala	5	-	-	-	-	-	-	33:begin
+praxeSa	6	-	-	-	-	-	-	33:inside
+TaMdA_1	8	-	-	9:mod	-	-	-	-
+jalavAyu_1	9	-	-	-	-	-	-	38:op1
+wIvra_2	11	-	-	12:mod	-	-	-	-
+DAla_2	12	-	mawup	14:mod	-	-	-	-
+BAga_2	14	-	pl	-	-	-	-	38:op2
+cIda_1	16	-	-	-	-	-	-	37:op1
+xevaxAra_1	18	-	-	-	-	-	-	37:op2
+Para_1	20	-	-	-	-	-	-	37:op3
+SakuMXArI_1	22	-	-	-	-	-	-	39:mod
+peda_1	23	-	-	-	-	-	-	39:head
+pA_1-yA_jA_wA_hE_1	24	-	-	0:main	-	-	-	-
+[conj_1]	30	-	-	14:r6	-	-	-	-
+[ne_1]	31	place	-	-	-	-	-	30:op1
+[ne_2]	32	place	-	-	-	-	-	30:op2
+[ne_3]	33	place	-	-	-	-	-	30:op3
+[conj_2]	37	-	-	39:re	-	-	-	-
+[conj_3]	38	-	-	24:k7p	-	-	-	-
+[nc_1]	39	-	-	24:k2	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+
+
+
+
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0093>
+#बेसिन में विविध प्रकार के वन्यजीव पाए जाते हैं।
+besina_1	1	-	-	7:k7p	-	def	-	-
+viviXa_5	3	-	-	4:mod	-	-	-	-
+prakAra_9	4	-	-	6:r6	-	-	-	-
+vanyajIva_1	6	anim	-	7:k2	-	-	-	-
+pA_1-yA_jA_wA_hE_1	7	-	-	0:main	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0094>
+#इनमें हाथी, बाघ, हिरण एवं बंदर आदि सामान्य रूप से पाए जाने वाले जीव हैं।
+$wyax	1	-	-	17:rn	Geo_ncert_7stnd_8ch_0093.6:coref	proximal	-	-
+hAWI_1	2	anim	-	-	-	-	-	19:op1
+bAGa_1	4	anim	-	-	-	-	-	19:op2
+hiraNa_1	6	anim	-	-	-	-	-	19:op3
+baMxara_1	8	anim	-	-	-	-	-	19:op4
+sAmAnya_2	10	-	-	11:mod	-	-	-	-
+rUpa_16	11	-	-	13:krvn	-	-	-	-
+pA_13	13	-	mawup	16:mod	-	-	-	-
+jIva_4	16	anim	-	17:k1	-	-	-	-
+hE_1-pres	17	-	-	0:main	-	-	-	-
+[conj_1]	19	-	-	17:k1s	-	-	-	-
+Axi_15	20	-	-	-	-	-	-	19:op5
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0095>
+#एक सींग वाला गैंडा ब्रह्मपुत्र के मैदानों में पाया जाता है।
+1	1	-	-	2:card	-	-	-	-
+sIMga_1	2	-	mawupa	4:mod	-	-	-	-
+gEMdA_1	4	anim	-	9:k2	-	-	-	-
+brahmapuwra	5	-	-	-	-	-	-	10:begin
+mExAna_5	7	-	pl	9:k7p	-	-	-	-
+pA_1-yA_jA_wA_hE_1	9	-	-	0:main	-	-	-	-
+[ne_1]	10	place	-	7:r6	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0096>
+#डेल्टा क्षेत्र में बंगाल टाइगर एवं मगर पाए जाते है।
+deltA_1	1	-	-	-	-	-	-	12:mod
+kRewra_5	2	-	-	-	-	-	-	12:head
+baMgAla	4	-	-	-	-	-	-	16:begin
+tAigara	5	-	-	-	-	-	-	16:inside
+pA_1-yA_jA_wA_hE_1	8	-	-	0:main	-	-	-	-
+[nc_1]	12	-	-	8:k7p	-	-	-	-
+[conj_1]	14	-	-	8:k2	-	-	-	-
+magara_1	15	-	-	-	-	-	-	14:op2
+[ne_1]	16	ne	-	-	-	-	-	14:op1
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0097>
+#नदी के साफ जल, झील एवं बंगाल की खाडी में प्रचुर मात्रा में जलीय जीव पाए जाते हैं।
+naxI_1	1	-	-	4:r6	-	-	-	-
+sAPa	3	-	-	4:mod	-	-	-	-
+jala_1	4	-	-	-	-	-	-	22:op1
+JIla_1	6	-	-	-	-	-	-	22:op2
+baMgAla	8	-	-	-	-	-	-	23:begin
+kI	24	-	-	-	-	-	-	23:inside
+KAdI	10	-	-	-	-	-	-	23:inside
+pracura_3	12	-	-	13:intf	-	-	-	-
+mAwrA_9	13	-	-	17:krvn	-	-	-	-
+jalIya_1	15	-	-	16:mod	-	-	-	-
+jIva_2	16	-	-	17:k1	-	-	-	-
+pA_1-yA_jA_wA_hE_1	17	-	-	0:main	-	-	-	-
+[conj_1]	22	-	-	17:k7p	-	-	-	-
+[ne_1]	23	ne	-	-	-	-	-	22:op3
+%pass-affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0098>
+#रोहू, कतला एवं हिलसा मछलियों की सबसे लोकप्रिय प्रजातियाँ हैं।
+rohU_1	1	anim	-	-	-	-	-	13:op1
+kawalA_3	3	anim	-	-	-	-	-	13:op2
+hilasA_1	5	anim	-	-	-	-	-	13:op3
+maCalI_1	6	anim	pl	10:r6	-	-	-	-
+lokapriya_1	9	-	superl	10:mod	-	-	-	-
+prajAwi_2	10	-	pl	11:k1s	-	-	-	-
+hE_1-pres	11	-	-	0:main	-	-	-	-
+[conj_1]	13	-	-	11:k1	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0099>
+#मछली एवं चावल इस क्षेत्र में रहने वाले लोगों का मुख्य आहार है।
+maCalI_1	1	pl	-	-	-	-	-	15:op1
+cAvala_1	3	-	-	-	-	-	-	15:op2
+$wyax	4	-	-	5:dem	-	proximal	-	-
+kRewra	5	-	-	7:k7p	-	-	-	-
+raha_1	7	-	-	9:mod	-	-	-	-
+loga_2	9	anim	pl	12:r6	-	-	-	-
+muKya_19	11	-	-	12:mod	-	-	-	-
+AhAra_2	12	-	-	13:k1s	-	-	-	-
+hE_1-pres	13	-	-	0:main	-	-	-	-
+[conj_1]	15	-	-	13:k1	-	-	-	-
+%affirmative
+</segment_id>
+

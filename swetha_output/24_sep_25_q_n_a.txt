@@ -1,0 +1,16 @@
+# USR-NLG Paragraph Generation Results
+# Source: data/test/input.txt
+# Language: english
+# Mode: zero_shot
+# Total items: 1
+# Successful batches: 1/1
+# Generated on: 2025-09-25 15:57:15
+# Segment Order: Geo_ncert_7stnd_8ch_0122|Geo_ncert_7stnd_8ch_0123|Geo_ncert_7stnd_8ch_0124|Geo_ncert_7stnd_8ch_0125|Geo_ncert_7stnd_8ch_0126|Geo_ncert_7stnd_8ch_0127|Geo_ncert_7stnd_8ch_0128|Geo_ncert_7stnd_8ch_0129|Geo_ncert_7stnd_8ch_0130|Geo_ncert_7stnd_8ch_0131|Geo_ncert_7stnd_8ch_0132
+
+sentence_ids: Geo_ncert_7stnd_8ch_0122|Geo_ncert_7stnd_8ch_0123|Geo_ncert_7stnd_8ch_0124|Geo_ncert_7stnd_8ch_0125|Geo_ncert_7stnd_8ch_0126|Geo_ncert_7stnd_8ch_0127|Geo_ncert_7stnd_8ch_0128|Geo_ncert_7stnd_8ch_0129|Geo_ncert_7stnd_8ch_0130|Geo_ncert_7stnd_8ch_0131|Geo_ncert_7stnd_8ch_0132
+type: paragraph
+segments: 11
+original: आप उस महाद्वीप के नाम बताएँ जो अमेजन बेसिन में स्थित है। | अमेजन बेसिन के लोग कौन-सी फसल उपजाते हैं? | अमेजन के वर्षावन में कौन-से पक्षी पाए जाते हैं? | गंगा नदी के तट पर कौन से प्रमुख शहर स्थित हैं? | एक सींग वाले गैंडे कहाँ पाए जाते हैं? | टूकन क्या हैं? | मैनियॉक कहाँ का प्रमुख भोजन है? | कोलकाता किस नदी के तट पर स्थित है? | देवदार एवं फर किसके प्रकार हैं? | बंगाल टाईगर कहाँ मिलते हैं? | वर्षावन लुप्त हो रहे हैं।
+generated: You tell the names of those continents, which are situated in the Amazon basin? What crop do the people grow in the Amazon basin? What bird is found in the Amazon rainforest? Which major city is situated on the banks of the Ganges river? Where are one-horned rhinoceroses found? What is ^tUkana? Where is the main food in ManiyOYka? Where is Kolkata situated on the banks of which river? What kind of Deodar and Fir are? Where is the Bengal Tiger found? The rainforest is becoming extinct.
+==================================================
+

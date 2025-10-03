@@ -1,0 +1,16 @@
+# USR-NLG Paragraph Generation Results
+# Source: data/test/input.txt
+# Language: english
+# Mode: zero_shot
+# Total items: 1
+# Successful batches: 1/1
+# Generated on: 2025-09-25 15:53:17
+# Segment Order: Geo_ncert_7stnd_8ch_0100|Geo_ncert_7stnd_8ch_0101|Geo_ncert_7stnd_8ch_0102|Geo_ncert_7stnd_8ch_0103|Geo_ncert_7stnd_8ch_0104|Geo_ncert_7stnd_8ch_0105|Geo_ncert_7stnd_8ch_0106|Geo_ncert_7stnd_8ch_0107|Geo_ncert_7stnd_8ch_0108|Geo_ncert_7stnd_8ch_0110|Geo_ncert_7stnd_8ch_0111
+
+sentence_ids: Geo_ncert_7stnd_8ch_0100|Geo_ncert_7stnd_8ch_0101|Geo_ncert_7stnd_8ch_0102|Geo_ncert_7stnd_8ch_0103|Geo_ncert_7stnd_8ch_0104|Geo_ncert_7stnd_8ch_0105|Geo_ncert_7stnd_8ch_0106|Geo_ncert_7stnd_8ch_0107|Geo_ncert_7stnd_8ch_0108|Geo_ncert_7stnd_8ch_0110|Geo_ncert_7stnd_8ch_0111
+type: paragraph
+segments: 11
+original: विनोद एक मछुआरा है जो बिहार के मतवाली मौन गाँव में रहता है। | आज वह एक प्रसन्न व्यक्ति है। | मछलियों की विभिन्न प्रजातियों को पालने के लिए उसने अपने साथी मछुआरों- रविन्द्रए किशोर, राजीव तथा अन्य के साथ मौन या चापझील को साफ किया। | झील में उगने वाले स्थानीय खरपतवार (वैलीनेरिया, हाइड्रिला) मछलियों का भोजन बनते हैं। | झील के आस-पास की भूमि उपजाऊ है। | वह इस जमीन पर धान, मक्का एवं दलहन, जैसी फसलें बोता है। | खेत की जुताई के लिए भैंसे का उपयोग किया जाता है। | वहाँ के लोग बहुत संतुष्ट हैं। | नदी में पकडने, खाने व बेचने के लिए काफी मछलियाँ हैं जिन्हें पकडकर वो पास के शहरों में भी बेचते हैं। | यह समुदाय प्रकृति के साथ समरसता बनाकर रहता है। | जब तक पास के शहरों का प्रदूषण इस झील तक नहीं पहुँचता तब तक मत्स्य पालन को कोई खतरा नहीं है।
+generated: Vinoxa is a fisherman. He, who lives in the village of Matawali Mona in Bihar, does. Today, he is a happy person. To nurture different species of fish, he, along with his fellow fishermen Ravindrae, Kishore, Rajiva, and others, is making efforts to be disciplined or enthusiastic. In the lake, the local Karapatawar, Vallisneria, and Hydrilla become the food of the fishes. The land around the lake is fertile. On this land, grains, maize, and pulses crops are sown. Buffaloes are used for field plowing. The people of that village are very satisfied. There are many fishes in the river to catch, eat, and sell. He sells them in nearby cities after catching them. This community maintains harmony with nature. Because of the abundance of nearby cities, there is no fear for fish farming near this lake, so there is no danger to fish farming at that time.
+==================================================
+

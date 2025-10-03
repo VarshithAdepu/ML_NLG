@@ -1,0 +1,270 @@
+<segment_id=Geo_ncert_7stnd_8ch_0062>
+#गंगा तथा ब्रह्मपुत्र की सहायक नदियाँ मिलकर भारतीय उपमहाद्वीप में गंगा-ब्रह्मपुत्र बेसिन का निर्माण करती है।
+gaMgA	1	-	-	-	-	-	-	21:begin
+brahmapuwra	3	-	-	-	-	-	-	22:begin
+sahAyaka_13	5	-	-	6:mod	-	-	-	-
+naxI_1	6	-	pl	7:k1	-	def	-	-
+mila_1	7	-	-	19:rpk	-	-	-	-
+BArawIya_1	8	-	-	9:mod	-	-	-	-
+upamahAxvIpa_1	9	-	-	19:k7p	-	def	-	-
+gaMgA	11	-	-	-	-	-	-	24:begin
+besina	12	-	-	-	-	-	-	24:inside
+nirmANa_17	14	-	-	-	-	-	-	19:kriyAmUla
+kara_1-wA_hE_1	15	-	-	-	-	-	-	19:verbalizer
+[cp_1]	19	-	-	0:main	-	-	-	-
+[conj_1]	20	-	-	6:r6	-	-	-	-
+[ne_1]	21	ne	-	-	-	-	-	20:op1
+[ne_2]	22	ne	-	-	-	-	-	20:op2
+brahmapuwra	23	-	-	-	-	-	-	24:inside
+[ne_3]	24	place	-	19:k2	-	def	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0063>
+#यह बेसिन उपोष्ण में 10° उत्तर से 30° उत्तर अक्षांश के मध्य स्थित है।
+$wyax	1	-	-	2:dem	-	proximal	-	-
+besina_1	2	-	-	14:k1	-	-	-	-
+upoRNa_1	3	-	-	-	-	-	-	17:whole
+10	5	-	-	-	-	-	-	21:count
+dIgrI+uwwara_3	6	-	-	-	-	-	-	21:unit
+30	8	-	-	-	-	-	-	22:count
+dIgrI+uwwara_3	9	-	-	-	-	-	-	22:unit
+akRAMSa_1	10	-	-	12:rdl	-	-	-	-
+maXya_1	12	-	-	-	-	-	-	17:part
+sWiwa_1	13	-	-	14:k1s	-	-	-	-
+hE_1-pres	14	-	-	0:main	-	-	-	-
+[spatial_1]	17	-	-	14:k7p	-	-	-	-
+[span_1]	18	-	-	12:rdl	-	-	-	-
+[dist_meas_1]	21	-	-	-	-	-	-	18:start
+[dist_meas_2]	22	-	-	-	-	-	-	18:end
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0064>
+#घाघरा, सोन, चंबल, गंडक, कोसी जैसी गंगा की सहायक नदियाँ एवं ब्रह्मपुत्र की सहायक नदियाँ इसमें अपवाहित होती हैं।
+GAGarA	1	-	-	-	-	-	-	27:begin
+sona	3	-	-	-	-	-	-	28:begin
+caMbala	5	-	-	-	-	-	-	29:begin
+gaMdaka	7	-	-	-	-	-	-	30:begin
+kosI	9	-	-	-	-	-	-	31:begin
+gaMgA	11	-	-	-	-	-	-	32:begin
+sahAyaka_13	13	-	-	14:mod	-	-	-	-
+naxI_1	14	-	pl	-	-	-	-	34:op1
+brahmapuwra	16	-	-	-	-	-	-	33:begin
+sahAyaka_13	18	-	-	19:mod	-	-	-	-
+naxI_1	19	-	pl	22:k1	-	-	-	-
+$wyax	20	-	-	22:k7p	 Geo_ncert_7stnd_8ch_0062.24:coref	proximal	-	-
+apavAhiwa_1	21	-	-	22:k1s	-	-	-	-
+ho_1-wA_hE_1	22	-	-	0:main	-	-	-	-
+[conj_1]	26	-	-	14:re	-	-	-	-
+[ne_1]	27	place	-	-	-	def	-	26:op1
+[ne_2]	28	place	-	-	-	def	-	26:op2
+[ne_3]	29	place	-	-	-	def	-	26:op3
+[ne_4]	30	place	-	-	-	def	-	26:op4
+[ne_5]	31	place	-	-	-	def	-	26:op5
+[ne_6]	32	place	-	14:r6	-	-	-	-
+[ne_7]	33	place	-	-	-	-	-	34:op2
+[conj_2]	34	-	-	19:r6	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0065>
+#आप एटलस की सहायता से ब्रह्मपुत्र की कुछ सहायक नदियों के नाम ढूंढे।
+$addressee	1	anim	pl	13:k1	-	respect	-	-
+^etalasa_1	2	-	-	13:k3	-	-	-	-
+brahmapuwra	6	-	-	-	-	-	-	14:begin
+kuCa_1	8	-	-	10:quant	-	-	-	-
+sahAyaka_13	9	-	-	10:mod	-	-	-	-
+naxI_1	10	-	pl	12:r6	-	-	-	-
+nAma_1	12	-	-	13:k2	-	-	-	-
+DUMDa_1-o_1	13	-	-	0:main	-	-	-	-
+[ne_1]	14	place	-	10:r6	-	-	-	-
+%imperative
+</segment_id>
+
+
+
+
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0066>
+#गंगा एवं ब्रह्मपुत्र के मैदान, पर्वत एवं हिमालय के गिरिपाद तथा सुंदरवन डेल्टा इस बेसिन की मुख्य विशेषताएँ हैं।
+gaMgA	1	-	-	-	-	-	-	25:begin
+brahmapuwra	3	-	-	-	-	-	-	26:begin
+mExAna_1	5	-	-	-	-	-	-	24:op1
+parvawa_1	7	-	-	-	-	-	-	23:op1
+himAlaya	9	-	-	-	-	-	-	27:begin
+giripAxa_1	11	-	-	-	-	-	-	24:op2
+suMxaravana	13	-	-	-	-	-	-	22:begin
+deltA_1	14	-	-	-	-	-	-	24:op3
+$wyax	15	-	-	16:dem	-	proximal	-	-
+besina_1	16	-	-	19:r6	-	-	-	-
+muKya_1	18	-	-	19:mod	-	-	-	-
+viSeRawA_1	19	-	pl	20:k1s	-	-	-	-
+hE_1-pres	20	-	-	0:main	-	-	-	-
+[ne_1]	22	-	-	14:rs	-	-	-	-
+[conj_1]	23	-	-	11:r6	-	-	-	-
+[conj_2]	24	-	-	20:k1	-	-	-	-
+[ne_1]	25	place	-	-	-	-	-	28:op1
+[ne_2]	26	place	-	-	-	-	-	28:op2
+[ne_1]	27	place	-	-	-	-	-	23:op2
+[conj_3]	28	-	-	5:r6	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0067>
+#मैदानी क्षेत्र में अनेक चापझील पाई जाती हैं।
+mExAnI_2	1	-	-	2:mod	-	-	-	-
+kRewra_5	2	-	-	6:k7p	-	-	-	-
+aneka_1	4	-	-	5:quant	-	-	-	-
+cApaJIla_1	5	-	-	6:k2	-	-	-	-
+pA_1-yA_jA_wA_hE_1	6	-	-	0:main	-	-	-	-
+%pass_affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0068>
+#यहाँ की जलवायु मुख्यतः मानसूनी हैं।
+$wyax	1	-	-	3:r6	Geo_ncert_7stnd_8ch_0062.24:coref	proximal	-	-
+jalavAyu_1	3	-	-	6:k1	-	-	-	-
+muKyawa_2	4	-	-	6:krvn	-	-	-	-
+mAnasUnI_1	5	-	-	6:k1s	-	-	-	-
+hE_1-pres	6	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0069>
+#मानसून में मध्य जून से मध्य सितंबर के बीच वर्षा होती है।
+mAnasUna_1	1	season	-	-	-	-	-	13:whole
+maXya_1	3	-	-	4:mod	-	-	-	-
+jUna_1	4	moy	-	-	-	-	-	12:start
+maXya_1	6	-	-	7:mod	-	-	-	-
+siwaMbara_1	7	moy	-	-	-	-	-	12:end
+varRA_1	10	-	-	11:k1	-	-	-	-
+ho_1-wA_hE_1	11	-	-	0:main	-	-	-	-
+[span_1]	12	-	-	-	-	-	-	13:part
+[temporal_1]	13	-	-	11:k7t	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0070a>
+#ग्रीष्म ऋतु में गर्मी होती है।
+grIRma_1	1	season	-	2:rs	-	-	-	-
+qwu_1	2	-	-	10:k7t	-	-	-	-
+garmI_1	4	-	-	10:k1	-	-	-	-
+ho_1-wA_hE_1	10	-	-	0:main	-	-	-	-
+% 
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0070b>
+#एवं शीत ऋतु में ठंड होती है।
+SIwa_4	1	season	-	5:rs	-	-	-	-
+ho_1-wA_hE_1	3	-	-	0:main	Geo_ncert_7stnd_8ch_0070a.10:samuccaya	-	-	-
+TaMda_1	4	-	-	3:k1	-	-	-	-
+qwu_1	5	-	-	3:k7t	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0071>
+#आप भारत का मानचित्र देखिए।
+$addressee	1	anim	pl	5:k1	-	respect	-	-
+BArawa	2	-	-	-	-	-	-	6:begin
+mAnaciwra_1	4	-	-	5:k2	-	-	-	-
+xeKa_1-o_1	5	-	-	0:main	-	-	-	-
+[ne_1]	6	place	-	4:r6	-	-	-	-
+%imperative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0072>
+#आप उन राज्यों के नाम बताइये जहाँ गंगा-ब्रह्मपुत्र बेसिन स्थित है।
+$addressee	1	anim	pl	6:k1	-	respect	-	-
+$wyax	2	-	-	3:dem	-	distal	-	-
+rAjya_1	3	-	pl	5:r6	-	-	-	-
+nAma_1	5	-	-	6:k2	-	-	-	-
+bawA_1-o_1	6	-	-	0:main	-	-	-	-
+$yax	7	-	-	11:k7p	3:coref	-	-	-
+gaMgA	8	-	-	-	-	-	-	15:begin
+besina	9	-	-	-	-	-	-	15:inside
+sWiwa_10	10	-	-	11:k1s	-	-	-	-
+hE_1-pres	11	-	-	3:rcloc	-	-	-	-
+brahmapuwra	14	-	-	-	-	-	-	15:inside
+[ne_1]	15	place	-	11:k1	-	-	-	-
+%imperative
+</segment_id>
+
+
+
+
+
+
+
+<segment_id=Geo_ncert_7stnd_8ch_0073>
+#बेसिन क्षेत्र में विभिन्न प्रकार की स्थलाकृति है।
+^besina_1	1	-	-	-	-	-	-	10:mod
+kRewra_5	2	-	-	-	-	-	-	10:head
+viBinna_4	4	-	-	5:mod	-	-	-	-
+prakAra_7	5	-	-	7:r6	-	-	-	-
+sWalAkqwi_1	7	-	-	8:k1	-	-	-	-
+hE_1-pres	8	-	-	0:main	-	-	-	-
+[nc_1]	10	-	-	8:k7p	-	def	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0074>
+#जनसंख्या के वितरण में पर्यावरण की प्रमुख भूमिका होती है।
+janasaMKyA_1	1	-	-	3:r6	-	-	-	-
+viwaraNa_1	3	-	-	9:k7	-	-	-	-
+paryAvaraNa_1	5	-	-	8:r6	-	-	-	-
+pramuKa_7	7	-	-	8:mod	-	-	-	-
+BUmikA_2	8	-	-	9:k1	-	-	-	-
+ho_1-wA_hE_1	9	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0075>
+#तीव्र ढाल वाले पर्वतीय क्षेत्र बसने के लिए प्रतिकूल हैं ।
+wIvra_2	1	-	-	2:mod	-	-	-	-
+DAla_2	2	-	mawupa	5:mod	-	-	-	-
+parvawIya_3	4	-	-	5:mod	-	-	-	-
+kRewra_5	5	-	-	10:k1	-	def	-	-
+basa_1	6	-	-	10:rt	-	-	-	-
+prawikUla_1	9	-	-	10:k1s	-	-	-	-
+hE_1-pres	10	-	-	0:main	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0076>
+#अतः गंगा-ब्रह्मपुत्र बेसिन के पर्वतीय क्षेत्र में कम लोग रहते हैं।
+gaMgA	1	-	-	-	-	-	-	15:begin
+besina	2	-	-	-	-	-	-	15:inside
+parvawIya_3	4	-	-	5:mod	-	-	-	-
+kRewra_5	5	-	-	9:k7p	-	def	-	-
+loga_2	8	-	-	9:k1	-	-	-	-
+raha_1-wA_hE_1	9	-	-	0:main	Geo_ncert_7stnd_8ch_0075.10:pariNAma	-	-	-
+brahmapuwra	13	-	-	-	-	-	-	15:inside
+kama_4	14	-	-	8:mod	-	-	-	-
+[ne_1]	15	place	-	5:r6	-	def	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0077a>
+#मानव प्रवास के लिए मैदानी क्षेत्र सबसे उपयुक्त है ।
+mAnava_3	1	-	-	-	-	-	-	11:mod
+pravAsa_5	2	-	-	-	-	-	-	11:head
+mExAnI_2	5	-	-	6:mod	-	-	-	-
+kRewra_5	6	-	-	9:k1	-	def	-	-
+upayukwa_2	8	-	superl	9:k1s	-	-	-	-
+hE_1-pres	9	-	-	0:main	-	-	-	-
+[nc_1]	11	-	-	9:rt	-	-	-	-
+%affirmative
+</segment_id>
+
+<segment_id=Geo_ncert_7stnd_8ch_0077b>
+#अतः यहाँ जनसंख्या घनत्व अधिक है।
+$wyax	1	-	-	5:k7p	Geo_ncert_7stnd_8ch_0077a.6:coref	proximal	-	-
+janasaMKyA_1	2	-	-	3:r6	-	-	-	-
+Ganawva_1	3	-	-	5:k1	-	-	-	-
+hE_1-pres	5	-	-	0:main	Geo_ncert_7stnd_8ch_0077a.9:pariNAma	-	-	-
+aXika_1	6	-	-	5:k1s	-	-	-	-
+%affirmative
+</segment_id>
+
